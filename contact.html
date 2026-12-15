@@ -89,15 +89,6 @@
         }
     </style>
 
-    <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PSVDWLNJNV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-PSVDWLNJNV');
-</script>
 </head>
 
 <body id="page-top">
@@ -214,209 +205,227 @@
                     </div>
                 </div>
 
-                <div class="row justify-content-center mb-5">
-                    <div class="col-lg-7 col-xl-6">
-                        <!-- Netlify contact form -->
-                        <form
-                            name="contact"
-                            method="POST"
-                            data-netlify="true"
-                            netlify-honeypot="bot-field"
-                        >
-                            <input
-                                type="hidden"
-                                name="form-name"
-                                value="contact"
-                            />
+               
+<div class="row justify-content-center mb-5">
+    <div class="col-lg-7 col-xl-6">
 
-                            <!-- Spam protection -->
-                            <p hidden>
-                                <label>
-                                    Leave this field empty:
-                                    <input
-                                        name="bot-field"
-                                        autocomplete="off"
-                                        tabindex="-1"
-                                    />
-                                </label>
-                            </p>
+        <!-- Netlify Contact Form -->
+        <form
+            name="contact"
+            method="POST"
+            action="thank-you.html"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+        >
 
-                            <p class="small text-muted">
-                                Fields marked * are required.
-                            </p>
+            <!-- Netlify Form Identification -->
+            <input
+                type="hidden"
+                name="form-name"
+                value="contact"
+            />
 
-                            <!-- Name -->
-                            <div class="form-floating mb-3">
-                                <input
-                                    class="form-control"
-                                    id="name"
-                                    name="name"
-                                    type="text"
-                                    placeholder="Your name"
-                                    autocomplete="name"
-                                    required
-                                />
-                                <label for="name">Full name *</label>
-                            </div>
+            <!-- Spam Protection -->
+            <p hidden>
+                <label>
+                    Leave this field empty:
+                    <input
+                        name="bot-field"
+                        autocomplete="off"
+                        tabindex="-1"
+                    />
+                </label>
+            </p>
 
-                            <!-- Email -->
-                            <div class="form-floating mb-3">
-                                <input
-                                    class="form-control"
-                                    id="email"
-                                    name="email"
-                                    type="email"
-                                    placeholder="name@example.com"
-                                    autocomplete="email"
-                                    required
-                                />
-                                <label for="email">Email address *</label>
-                            </div>
+            <p class="small text-muted">
+                Fields marked * are required.
+            </p>
 
-                            <!-- Business name -->
-                            <div class="form-floating mb-3">
-                                <input
-                                    class="form-control"
-                                    id="business"
-                                    name="business"
-                                    type="text"
-                                    placeholder="Business or organization"
-                                    autocomplete="organization"
-                                />
-                                <label for="business">
-                                    Business or organization (optional)
-                                </label>
-                            </div>
+            <!-- Full Name -->
+            <div class="form-floating mb-3">
+                <input
+                    class="form-control"
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    required
+                />
+                <label for="name">Full name *</label>
+            </div>
 
-                            <!-- Existing website -->
-                            <div class="form-floating mb-3">
-                                <input
-                                    class="form-control"
-                                    id="website"
-                                    name="website"
-                                    type="text"
-                                    placeholder="Your website address"
-                                    inputmode="url"
-                                />
-                                <label for="website">
-                                    Current website (optional)
-                                </label>
-                            </div>
+            <!-- Email Address -->
+            <div class="form-floating mb-3">
+                <input
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="name@example.com"
+                    autocomplete="email"
+                    required
+                />
+                <label for="email">Email address *</label>
+            </div>
 
-                            <!-- Service -->
-                            <div class="form-floating mb-3">
-                                <select
-                                    class="form-select"
-                                    id="service"
-                                    name="service"
-                                    required
-                                >
-                                    <option value="" selected disabled>
-                                        Choose a service
-                                    </option>
-                                    <option value="Website Design">
-                                        Website Design
-                                    </option>
-                                    <option value="Website Redesign">
-                                        Website Redesign
-                                    </option>
-                                    <option value="Online Store">
-                                        Online Store
-                                    </option>
-                                    <option value="Website Updates and Support">
-                                        Website Updates &amp; Support
-                                    </option>
-                                    <option value="Other or Not Sure">
-                                        Something Else / Not Sure Yet
-                                    </option>
-                                </select>
-                                <label for="service">
-                                    What can I help with? *
-                                </label>
-                            </div>
+            <!-- Business Name -->
+            <div class="form-floating mb-3">
+                <input
+                    class="form-control"
+                    id="business"
+                    name="business"
+                    type="text"
+                    placeholder="Business or organization"
+                    autocomplete="organization"
+                />
+                <label for="business">
+                    Business or organization (optional)
+                </label>
+            </div>
 
-                            <!-- Message -->
-                            <div class="form-floating mb-4">
-                                <textarea
-                                    class="form-control"
-                                    id="message"
-                                    name="message"
-                                    placeholder="Tell me about your project"
-                                    style="height: 12rem;"
-                                    required
-                                ></textarea>
-                                <label for="message">
-                                    Tell me about your project *
-                                </label>
-                            </div>
+            <!-- Existing Website -->
+            <div class="form-floating mb-3">
+                <input
+                    class="form-control"
+                    id="website"
+                    name="website"
+                    type="text"
+                    placeholder="Your website address"
+                    inputmode="url"
+                    autocomplete="url"
+                />
+                <label for="website">
+                    Current website (optional)
+                </label>
+            </div>
 
-                            
+            <!-- Service Selection -->
+            <div class="form-floating mb-3">
+                <select
+                    class="form-select"
+                    id="service"
+                    name="service"
+                    required
+                >
+                    <option value="" selected disabled>
+                        Choose a service
+                    </option>
 
-                            <div class="d-grid">
-                                <button
-                                    class="btn btn-primary btn-xl"
-                                    type="submit"
-                                >
-                                    Send Message
-                                </button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
+                    <option value="Website Design">
+                        Website Design
+                    </option>
 
-                <!-- Direct email -->
-                <div class="text-center">
-                    <i
-                        class="bi-envelope fs-2 text-muted"
-                        aria-hidden="true"
-                    ></i>
+                    <option value="Website Redesign">
+                        Website Redesign
+                    </option>
 
-                    <p class="text-muted mt-3 mb-2">
-                        Prefer to email me directly?
-                    </p>
+                    <option value="Online Store">
+                        Online Store
+                    </option>
 
-                    <a
-                        class="contact-email"
-                        href="mailto:info@pinkkarddesign.com"
-                    >
-                        info@pinkkarddesign.com
-                    </a>
-                </div>
+                    <option value="Website Updates and Support">
+                        Website Updates &amp; Support
+                    </option>
+
+                    <option value="Other or Not Sure">
+                        Something Else / Not Sure Yet
+                    </option>
+                </select>
+
+                <label for="service">
+                    What can I help with? *
+                </label>
+            </div>
+
+            <!-- Project Message -->
+            <div class="form-floating mb-4">
+                <textarea
+                    class="form-control"
+                    id="message"
+                    name="message"
+                    placeholder="Tell me about your project"
+                    style="height: 12rem;"
+                    required
+                ></textarea>
+
+                <label for="message">
+                    Tell me about your project *
+                </label>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="d-grid">
+                <button
+                    class="btn btn-primary btn-xl"
+                    type="submit"
+                >
+                    Send Message
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<!-- Direct Email -->
+<div class="text-center">
+    <i
+        class="bi bi-envelope fs-2 text-muted"
+        aria-hidden="true"
+    ></i>
+
+    <p class="text-muted mt-3 mb-2">
+        Prefer to email me directly?
+    </p>
+
+    <a
+        class="contact-email"
+        href="mailto:info@pinkkarddesign.com"
+    >
+        info@pinkkarddesign.com
+    </a>
+</div>
+
             </div>
         </section>
     </main>
 
     <!-- Footer -->
-
     <footer class="py-4">
-    <div class="container px-4 px-lg-5 text-center">
-        <div class="mb-3">
-            <a
-                href="https://www.instagram.com/pinkkarddesign/"
-                target="_blank"
-                rel="noopener noreferrer"
+        <div class="container px-4 px-lg-5 text-center">
+
+            <div class="mb-3">
+                <a
+                    href="https://www.instagram.com/pinkkarddesign/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Follow PinkkardDesign on Instagram
+                    <span class="visually-hidden">
+                        (opens in a new tab)
+                    </span>
+                </a>
+            </div>
+
+            <nav
+                aria-label="Footer navigation"
+                class="d-flex flex-wrap justify-content-center gap-3 mb-3"
             >
-                Follow PinkkardDesign on Instagram
-                <span class="visually-hidden">(opens in a new tab)</span>
-            </a>
+                <a href="contact.html">Contact</a>
+                <a href="terms.html">Terms &amp; Conditions</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
+
+            <div class="small text-muted">
+                Copyright &copy; 2026 PinkkardDesign LLC
+            </div>
+
         </div>
+    </footer>
 
-        <nav
-            aria-label="Footer navigation"
-            class="d-flex flex-wrap justify-content-center gap-3 mb-3"
-        >
-            <a href="contact.html">Contact</a>
-            <a href="terms.html">Terms &amp; Conditions</a>
-            <a href="privacy.html">Privacy Policy</a>
-        </nav>
-
-        <div class="small text-muted">
-            Copyright &copy; 2026 PinkkardDesign LLC
-        </div>
-    </div>
-</footer>
-
-    <!-- Bootstrap handles the mobile navigation -->
+    <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
