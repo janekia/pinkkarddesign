@@ -1,0 +1,51 @@
+# ==========================================
+# PinkkardDesign - Netlify Configuration
+# ==========================================
+
+# Deployment Settings
+[build]
+  publish = "."
+
+  # Security Headers
+[[headers]]
+  for = "/*"
+
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+    # Image Caching
+[[headers]]
+  for = "/src/assets/*"
+
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# CSS Caching
+[[headers]]
+  for = "/css/*"
+
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+# JavaScript Caching
+[[headers]]
+  for = "/js/*"
+
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+    # Prevent Thank-You Page Indexing
+[[headers]]
+  for = "/thank-you"
+
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/thank-you.html"
+
+  [headers.values]
+    X-Robots-Tag = "noindex"
