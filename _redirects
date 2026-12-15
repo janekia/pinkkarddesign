@@ -1,3 +1,9 @@
+# Primary domain redirect
+https://pinkkarddesigns.netlify.app/* https://pinkkarddesign.com/:splat 301!
+
+# Featured project redirects
 /featuredProject /featuredproject 301
 /featuredProject.html /featuredproject 301
+
+# Certificate redirects
 /src/certificates/* /certificates/:splat 301
