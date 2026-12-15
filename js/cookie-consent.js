@@ -14,11 +14,17 @@ gtag('consent', 'default', {
     ad_personalization: 'denied'
 });
 
+// Only allow analytics on the production website
+const isProduction = 
+    window.location.hostname === 'pinkkarddesign.com';
+
 let analyticsLoaded = false;
 
 // Load Google Analytics
 function loadAnalytics() {
-    if (analyticsLoaded) return;
+    if (!isProduction || analyticsLoaded) return;
+
+    window['ga-disable-G-PSVDWLNJNV'] = false;
 
     analyticsLoaded = true;
 
@@ -58,10 +64,12 @@ function removeAnalyticsCookies() {
 // Check saved cookie preferences
 const savedConsent = localStorage.getItem('cookieConsent');
 
-if (savedConsent === 'accepted') {
+// Disable analytics by default
+window['ga-disable-G-PSVDWLNJNV'] = true;
+
+// Enable analytics only on production with consent
+if (isProduction && savedConsent === 'accepted') {
     loadAnalytics();
-} else {
-    window['ga-disable-G-PSVDWLNJNV'] = true;
 }
 
 // Create cookie banner
@@ -114,9 +122,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
             localStorage.setItem('cookieConsent', 'accepted');
 
-            window['ga-disable-G-PSVDWLNJNV'] = false;
+           window['ga-disable-G-PSVDWLNJNV'] = !isProduction;
 
-            loadAnalytics();
+             loadAnalytics();
 
             banner.hidden = true;
         });
