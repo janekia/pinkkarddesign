@@ -11005,7 +11005,7 @@ header.masthead {
 header.masthead.masthead-home {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("/src/assets/home-masthead.jpg");
+        url("/src/assets/home-masthead.webp");
 }
 
 /* Services */
