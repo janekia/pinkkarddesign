@@ -1,554 +1,1532 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Need a website built, fixed or improved? PinkkardDesign offers website design, consulting and SEO in Charlotte, NC, and nationwide."
+        />
 
+        <meta name="author" content="Janekia Pinkard" />
 
+        <title>Website Design, Consulting &amp; SEO | PinkkardDesign</title>
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-        name="description"
-        content="Meet Janekia of PinkkardDesign, a Black-owned web design business creating custom websites, redesigns, and online stores for small businesses."
-    />
-    <meta name="author" content="Janekia Pinkard" />
+        <link rel="canonical" href="https://pinkkarddesign.com/" />
 
-    <title>Black-Owned Web Design for Small Businesses | PinkkardDesign</title>
+        <!-- Favicon -->
+        <link
+            rel="icon"
+            type="image/png"
+            href="/src/assets/favicon-32x32.png"
+        />
 
-    <link rel="canonical" href="https://pinkkarddesign.com/" />
+        <!-- Bootstrap Icons -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+            rel="stylesheet"
+        />
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/src/assets/favicon-32x32.png" />
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <!-- Bootstrap Icons -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
-        rel="stylesheet"
-    />
+        <link
+            href="https://fonts.googleapis.com/css?family=Merriweather+Sans:400,700&amp;display=swap"
+            rel="stylesheet"
+        />
 
-    <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css?family=Merriweather+Sans:400,700"
-        rel="stylesheet"
-    />
-    <link
-        href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic"
-        rel="stylesheet"
-    />
+        <link
+            href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic&amp;display=swap"
+            rel="stylesheet"
+        />
 
-    <!-- Social sharing preview -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="PinkkardDesign" />
-    <meta
-        property="og:title"
-        content="Small Business Website Design | PinkkardDesign"
-    />
-    <meta
-        property="og:description"
-        content="Thoughtful websites for small businesses, organizations, and personal brands. Let’s bring your ideas online."
-    />
-    <meta property="og:url" content="https://pinkkarddesign.com/" />
-    <meta
-        property="og:image"
-        content="https://pinkkarddesign.com/src/assets/home-masthead.jpg"
-    />
-    <meta
-        property="og:image:alt"
-        content="PinkkardDesign homepage masthead"
-    />
+        <!-- Open Graph -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="PinkkardDesign" />
+        <meta property="og:locale" content="en_US" />
+        <meta
+            property="og:title"
+            content="Website Design, Consulting &amp; SEO | PinkkardDesign"
+        />
+        <meta
+            property="og:description"
+            content="Need a website built, fixed or improved? PinkkardDesign offers website design, consulting and SEO in Charlotte, NC, and nationwide."
+        />
+        <meta property="og:url" content="https://pinkkarddesign.com/" />
+        <meta
+            property="og:image"
+            content="https://pinkkarddesign.com/src/assets/home-masthead.webp"
+        />
+        <meta
+            property="og:image:alt"
+            content="PinkkardDesign homepage masthead"
+        />
 
-    <!-- Preload homepage background image -->
-        <link rel="preload"
+        <!-- X / Twitter Card -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+            name="twitter:title"
+            content="Website Design, Consulting &amp; SEO | PinkkardDesign"
+        />
+        <meta
+            name="twitter:description"
+            content="Need a website built, fixed or improved? PinkkardDesign offers website design, consulting and SEO in Charlotte, NC, and nationwide."
+        />
+        <meta
+            name="twitter:image"
+            content="https://pinkkarddesign.com/src/assets/home-masthead.webp"
+        />
+        <meta
+            name="twitter:image:alt"
+            content="PinkkardDesign homepage masthead"
+        />
+
+        <!-- Preload homepage background image -->
+        <link
+            rel="preload"
             as="image"
             href="/src/assets/home-masthead.webp"
-            fetchpriority="high">
+            fetchpriority="high"
+        />
 
-    <!-- Core theme CSS (includes Bootstrap) -->
-    <link href="css/styles.css" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap) -->
+        <link href="css/styles.css" rel="stylesheet" />
 
+        <!-- Page styles -->
+        <style>
+            #mainNav {
+                background-color: #fff;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            }
 
+            #mainNav .navbar-brand,
+            #mainNav .navbar-nav .nav-item .nav-link {
+                color: #212529 !important;
+            }
 
-    <!-- Page styles -->
-    <style>
-        #mainNav {
-            background-color: #fff;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-        }
+            #mainNav .navbar-nav .nav-item .nav-link:hover,
+            #mainNav .navbar-nav .nav-item .nav-link:focus {
+                color: var(--bs-primary, #f4623a) !important;
+            }
 
-        #mainNav .navbar-brand,
-        #mainNav .navbar-nav .nav-item .nav-link {
-            color: #212529 !important;
-        }
+            #about {
+                padding-top: 10rem;
+                padding-bottom: 5rem;
+                scroll-margin-top: 5rem;
+            }
 
-        #mainNav .navbar-nav .nav-item .nav-link:hover,
-        #mainNav .navbar-nav .nav-item .nav-link:focus {
-            color: var(--bs-primary, #f4623a) !important;
-        }
+            .intro-heading {
+                font-size: clamp(2.25rem, 5vw, 3.75rem);
+                line-height: 1.15;
+            }
 
-        #about {
-            padding-top: 10rem;
-            padding-bottom: 5rem;
-            scroll-margin-top: 5rem;
-        }
+            .intro-copy {
+                max-width: 720px;
+                margin-left: auto;
+                margin-right: auto;
+                line-height: 1.8;
+            }
 
-        .intro-heading {
-            font-size: clamp(2.25rem, 5vw, 3.75rem);
-            line-height: 1.15;
-        }
+            .approach-card {
+                height: 100%;
+                padding: 2rem;
+                background-color: #fff;
+                border: 1px solid #e9ecef;
+                border-radius: 1rem;
+            }
 
-        .intro-copy {
-            max-width: 720px;
-            margin-left: auto;
-            margin-right: auto;
-            line-height: 1.8;
-        }
+            .section-label {
+                font-family: "Merriweather Sans", sans-serif;
+                font-size: 0.875rem;
+                font-weight: 700;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+            }
+            /* Frequently Asked Questions */
 
-        .approach-card {
-            height: 100%;
-            padding: 2rem;
-            background-color: #fff;
-            border: 1px solid #e9ecef;
-            border-radius: 1rem;
-        }
+            #faq summary {
+                cursor: pointer;
+                line-height: 1.6;
+            }
 
-        .section-label {
-            font-family: "Merriweather Sans", sans-serif;
-            font-size: 0.875rem;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-    </style>
+            #faq summary:hover {
+                color: var(--bs-primary, #c51159);
+            }
 
-    
-            <!-- Cookie Consent CSS -->
-        <link rel="stylesheet" href="css/cookie-consent.css">
+            #faq summary:focus-visible {
+                outline: 2px solid var(--bs-primary, #c51159);
+                outline-offset: 5px;
+                border-radius: 4px;
+            }
+
+            #faq details[open] summary {
+                color: var(--bs-primary, #c51159);
+            }
+            #faq details {
+                height: auto;
+            }
+        </style>
+
 
         <!-- Cookie Consent JavaScript -->
-        <script src="js/cookie-consent.js"></script>
+        <script src="js/analytics.js"></script>
+        <!-- Structured Data: Business, Founder, Website and Services -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": "Organization",
+                        "@id": "https://pinkkarddesign.com/#organization",
+                        "name": "PinkkardDesign",
+                        "legalName": "PinkkardDesign LLC",
+                        "url": "https://pinkkarddesign.com/",
+                        "email": "info@pinkkarddesign.com",
+                        "description": "PinkkardDesign is a Black-owned, woman-owned website design and consulting company based in Charlotte, NC, serving clients nationwide. We help individuals and small businesses build, fix, maintain and improve their websites through affordable website design, website consulting, technical support and SEO services.",
+                        "address": {
+                            "@type": "PostalAddress",
+                            "addressLocality": "Charlotte",
+                            "addressRegion": "NC",
+                            "addressCountry": "US"
+                        },
+                        "areaServed": {
+                            "@type": "Country",
+                            "name": "United States"
+                        },
+                        "sameAs": ["https://www.instagram.com/pinkkarddesign/"],
+                        "founder": {
+                            "@id": "https://pinkkarddesign.com/#founder"
+                        },
+                        "hasOfferCatalog": {
+                            "@id": "https://pinkkarddesign.com/#services"
+                        }
+                    },
+                    {
+                        "@type": "Person",
+                        "@id": "https://pinkkarddesign.com/#founder",
+                        "name": "Janekia Pinkard",
+                        "jobTitle": "Web Developer and Website Consultant",
+                        "worksFor": {
+                            "@id": "https://pinkkarddesign.com/#organization"
+                        }
+                    },
+                    {
+                        "@type": "WebSite",
+                        "@id": "https://pinkkarddesign.com/#website",
+                        "url": "https://pinkkarddesign.com/",
+                        "name": "PinkkardDesign",
+                        "inLanguage": "en-US",
+                        "publisher": {
+                            "@id": "https://pinkkarddesign.com/#organization"
+                        }
+                    },
+                    {
+                        "@type": "OfferCatalog",
+                        "@id": "https://pinkkarddesign.com/#services",
+                        "name": "PinkkardDesign Website Services",
+                        "itemListElement": [
+                            {
+                                "@type": "Offer",
+                                "itemOffered": {
+                                    "@type": "Service",
+                                    "name": "Website Creation",
+                                    "description": "Custom website design, responsive web design, personal website design, WordPress websites, e-commerce websites and landing pages.",
+                                    "provider": {
+                                        "@id": "https://pinkkarddesign.com/#organization"
+                                    }
+                                }
+                            },
+                            {
+                                "@type": "Offer",
+                                "itemOffered": {
+                                    "@type": "Service",
+                                    "name": "Website Repair and Maintenance",
+                                    "description": "Website redesign services, website repair services, website troubleshooting, pre-existing website maintenance, website maintenance services, web hosting and website migration services.",
+                                    "provider": {
+                                        "@id": "https://pinkkarddesign.com/#organization"
+                                    }
+                                }
+                            },
+                            {
+                                "@type": "Offer",
+                                "itemOffered": {
+                                    "@type": "Service",
+                                    "name": "SEO and Website Consulting",
+                                    "description": "Website audits, website usability audits, website consulting services, website planning services and affordable small business SEO services.",
+                                    "provider": {
+                                        "@id": "https://pinkkarddesign.com/#organization"
+                                    }
+                                }
+                            },
+                            {
+                                "@type": "Offer",
+                                "itemOffered": {
+                                    "@type": "Service",
+                                    "name": "AI and DIY Website Problems",
+                                    "description": "Website builder support, AI website repair, troubleshooting and improvements for existing AI-generated and DIY websites.",
+                                    "provider": {
+                                        "@id": "https://pinkkarddesign.com/#organization"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        </script>
+    </head>
 
-    <!-- Business information -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "@id": "https://pinkkarddesign.com/#organization",
-        "name": "PinkkardDesign",
-        "legalName": "PinkkardDesign LLC",
-        "url": "https://pinkkarddesign.com/",
-        "email": "info@pinkkarddesign.com",
-        "description": "Website design, redesign, online store setup, and website support for small businesses, organizations, and personal brands.",
-        "sameAs": [
-            "https://www.instagram.com/pinkkarddesign/"
-        ],
-        "founder": {
-            "@type": "Person",
-            "name": "Janekia Pinkard"
-        }
-    }
-    </script>
-
-</head>
-
-<body id="page-top">
-    
-<!-- Navigation -->
-<nav
-    class="navbar navbar-expand-lg navbar-light fixed-top py-3"
-    id="mainNav"
-    aria-label="Main navigation"
->
-    <div class="container px-4 px-lg-5">
-
-        <a class="navbar-brand" href="index.html">
-            PinkkardDesign
+    <body id="page-top">
+        <!-- Navigation -->
+        <a class="visually-hidden-focusable" href="#main-content">
+            Skip to main content
         </a>
-
-        <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarResponsive"
-            aria-controls="navbarResponsive"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
+        <nav
+            class="navbar navbar-expand-lg navbar-light fixed-top py-3"
+            id="mainNav"
+            aria-label="Main navigation"
         >
-            <span class="navbar-toggler-icon"></span>
-        </button>
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html"> PinkkardDesign </a>
 
-        <div class="collapse navbar-collapse" id="navbarResponsive">
-            <ul class="navbar-nav ms-auto my-2 my-lg-0">
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarResponsive"
+                    aria-controls="navbarResponsive"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#about">
-                        About
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="services.html">
-                        Services
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="portfolio.html">
-                        Portfolio
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="featuredproject.html">
-                        Featured Project
-                    </a>
-                </li>
-
-                <li class="nav-item dropdown">
-                    <a
-                        class="nav-link dropdown-toggle"
-                        href="#"
-                        id="contactDropdown"
-                        role="button"
-                        data-bs-toggle="dropdown"
-                        aria-expanded="false"
-                    >
-                        Contact
-                    </a>
-
-                    <ul class="dropdown-menu" aria-labelledby="contactDropdown">
-                        <li>
-                            <a class="dropdown-item" href="contact.html">
-                                Contact Me
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto my-2 my-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#about">
+                                About
                             </a>
                         </li>
 
-                        <li>
-                            <a class="dropdown-item" href="terms.html">
-                                Terms &amp; Conditions
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">
+                                Services
                             </a>
                         </li>
 
-                        <li>
-                            <a class="dropdown-item" href="privacy.html">
-                                Privacy Policy
+                        <li class="nav-item">
+                            <a class="nav-link" href="portfolio.html">
+                                Portfolio
                             </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="featuredproject.html">
+                                Featured Project
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
                         </li>
                     </ul>
-                </li>
-
-            </ul>
-        </div>
-    </div>
-</nav>
-
-    <!-- Masthead -->
-    <header class="masthead masthead-home">
-        <div class="container px-4 px-lg-5 h-100">
-            <div class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center">
-                <div class="col-lg-9 align-self-end">
-                    <h1 class="text-white fw-bold">
-                        Websites Built Around You
-                    </h1>
-                    <hr class="divider" />
-                </div>
-
-                <div class="col-lg-8 align-self-baseline">
-                   <p class="intro-copy text-white mb-4">
-                        Hey, I’m Janekia! A freelance web designer and the person behind
-                        PinkkardDesign. I create websites for small businesses,
-                        organizations, and personal brands. Need a site from scratch,
-                        a redesign, an online store, or help with hosting? Tell me
-                        what you have in mind, and we’ll figure out the next steps together.
-                  </p>
-
-                    <a class="btn btn-primary btn-xl" href="#about">
-                        Get to Know Me
-                    </a>
                 </div>
             </div>
-        </div>
-    </header>
-
-    <main>
-        <!-- About / Home introduction -->
-        <section id="about" aria-labelledby="about-heading">
-            <div class="container px-4 px-lg-5 text-center">
-                <p class="section-label text-muted mb-3">
-                    Welcome to PinkkardDesign
-                </p>
-
-                <h2 class="intro-heading mb-4" id="about-heading">
-                    Your Ideas. A Website That Fits.
-                </h2>
-
-                <hr class="divider" />
-
-                <p class="intro-copy text-muted mb-4">
-                    Running a business already asks a lot of you. Figuring out a website
-                    shouldn’t leave you feeling stuck. Tell me what you want people to
-                    see, do, or know when they visit. We can sort out the pieces together
-                    and make a website that feels like yours, and gives your customers an
-                    easy way to learn about your work and get in touch.
-                </p>
-
-                <div class="d-flex flex-wrap justify-content-center gap-3">
-                    <a class="btn btn-primary btn-xl" href="portfolio.html">
-                        Explore My Work
-                    </a>
-                    <a class="btn btn-outline-dark btn-xl" href="contact.html">
-                        Let’s Talk
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Meet the designer -->
-        <section
-            class="page-section bg-light"
-            aria-labelledby="designer-heading"
-        >
-            <div class="container px-4 px-lg-5">
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 text-center">
-                        <p class="section-label text-muted mb-3">
-                            Meet the Designer
-                        </p>
-
-                        <h2 id="designer-heading">Hi, I’m Janekia.</h2>
-                        <hr class="divider" />
-
-                        <p class="text-muted mb-0" style="line-height: 1.8;">
-                            I’m Janekia, the owner and web designer behind PinkkardDesign.
-                            I’m a small business owner too, so I know how much care goes
-                            into building something of your own. I love helping people
-                            bring their ideas online in a way that feels like them. My
-                            background in web development, business analysis, and quality
-                            assurance means I pay attention to the look of your website
-                            and the details that help it work smoothly. You’ll work
-                            directly with me, and there’s room to ask questions and share
-                            your ideas along the way.
-                            <br /><br />
-                            When I’m not working on a website, I’m probably taking a
-                            little break with my rescue pup, Sugalite, nearby.
-                        </p>
-
-                        <figure class="text-center mt-4">
-                            <img
-                                src="/src/assets/lil_sugalite _glasses(1).jpg"
-                                alt="Sugalite, Janekia’s rescue pup"
-                                class="img-fluid rounded"
-                                style="max-width: 420px; height: auto;"
-                                loading="lazy"
-                            />
-                            <figcaption class="text-muted mt-2">
-                                My rescue pup, Sugalite
-                            </figcaption>
-                        </figure>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Working together -->
-        <section
-            class="page-section"
-            aria-labelledby="approach-heading"
-        >
-            <div class="container px-4 px-lg-5">
-                <h2 class="text-center" id="approach-heading">
-                    A Personal Approach to Your Website
-                </h2>
-                <hr class="divider" />
-
-                <div class="row g-4 mt-4">
-                    <div class="col-md-4">
-                        <div class="approach-card text-center">
-                            <i
-                                class="bi-chat-dots fs-1 text-primary"
-                                aria-hidden="true"
-                            ></i>
-                            <h3 class="h4 mt-3">Start with Your Ideas</h3>
-                            <p class="text-muted mb-0">
-                                Tell me what you’re building and who you want to reach.
-                                We can talk it through, even if your ideas are still
-                                coming together.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4">
-                        <div class="approach-card text-center">
-                            <i
-                                class="bi-palette fs-1 text-primary"
-                                aria-hidden="true"
-                            ></i>
-                            <h3 class="h4 mt-3">Create Your Look</h3>
-                            <p class="text-muted mb-0">
-                                Your brand, your style, and your voice guide the design.
-                                I’ll make sure the layout is clear and works well on
-                                phones, too.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4">
-                        <div class="approach-card text-center">
-                            <i
-                                class="bi-check2-circle fs-1 text-primary"
-                                aria-hidden="true"
-                            ></i>
-                            <h3 class="h4 mt-3">Review &amp; Launch</h3>
-                            <p class="text-muted mb-0">
-                                We’ll look over the site together, test the details, and
-                                get it ready for you to share.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Web development training and certificates -->
-        <section
-            class="page-section bg-light"
-            aria-labelledby="training-heading"
-        >
-            <div class="container px-4 px-lg-5">
-                <div class="row justify-content-center">
-                    <div class="col-lg-9">
-                        <div class="text-center">
-                            <p class="section-label text-muted mb-3">
-                                Learning &amp; Practice
-                            </p>
-                            <h2 id="training-heading">
-                                Web Development Training &amp; Certificates
-                            </h2>
-                            <hr class="divider" />
-                            <p class="text-muted mt-3 mb-4">
-                                I’ve kept building my skills through hands-on web
-                                development training in front-end, React, and full-stack
-                                development.
-                            </p>
-                        </div>
-
-                       <div class="row g-3">
-    <div class="col-md-6">
-        <div class="approach-card">
-            <h3 class="h5">Nucamp</h3>
-            <ul class="text-muted mb-0">
-                <li>
-                    <a href="/src/certificates/HTML,_CSS_and_JavaScript-HTML,_CSS_and_JavaScript_Course_Certificate_3847.pdf"
-                       target="_blank" rel="noopener noreferrer">
-                        Web Development Fundamentals Bootcamp (2020)
-                    </a>
-                    <span class="visually-hidden">(opens in a new tab)</span>
-                </li>
-                <li>
-                    <a href="/src/certificates/Front_End_Web_UI_Frameworks_and_Tools_Bootstrap_4-Front_End_Web_and_Mobile_Development_Certificate_11392 (1).pdf"
-                       target="_blank" rel="noopener noreferrer">
-                        Front-End Web and Mobile Development Bootcamp (2021)
-                    </a>
-                    <span class="visually-hidden">(opens in a new tab)</span>
-                </li>
-                <li>
-                    <a href="/src/certificates/Dynamic_with_React-React_Course_Certificate_11395.pdf"
-                       target="_blank" rel="noopener noreferrer">
-                        Front-End Web Development: React (2021)
-                    </a>
-                    <span class="visually-hidden">(opens in a new tab)</span>
-                </li>
-                <li>
-                    <a href="/src/certificates/Front_End_Web_UI_Frameworks_and_Tools_Bootstrap_4-React_Native_Course_Certificate_11391.pdf"
-                       target="_blank" rel="noopener noreferrer">
-                        Front-End Web Development: React Native (2021)
-                    </a>
-                    <span class="visually-hidden">(opens in a new tab)</span>
-                </li>
-                <li>
-                    <a href="/src/certificates/Backend_with_NodeJS-Full_Stack_Web_and_Mobile_Development_Certificate_11394.pdf"
-                       target="_blank" rel="noopener noreferrer">
-                        Full Stack Web and Mobile Development Bootcamp (2021)
-                    </a>
-                    <span class="visually-hidden">(opens in a new tab)</span>
-                </li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="col-md-6">
-        <div class="approach-card">
-            <h3 class="h5">Simplilearn</h3>
-            <ul class="text-muted mb-0">
-                <li>
-                    <a href="/src/certificates/simplilearn-fullstack-course.pdf"
-                       target="_blank" rel="noopener noreferrer">
-                        Free Full Stack Developer Course (2026)
-                    </a>
-                    <span class="visually-hidden">(opens in a new tab)</span>
-                </li>
-            </ul>
-        </div>
-    </div>
-</div>
-        </section>
-
-        <!-- Contact invitation -->
-        <section
-            class="page-section bg-light"
-            aria-labelledby="contact-heading"
-        >
-            <div class="container px-4 px-lg-5 text-center">
-                <h2 id="contact-heading">
-                    Have a Website in Mind?
-                </h2>
-
-                <p class="text-muted mt-3 mb-4">
-                    Have an idea, a website that needs some attention, or questions
-                    about where to start? Tell me a little about your project.
-                    I work with clients remotely, so we can build something
-                    together wherever you’re based.
-                </p>
-
-                <a class="btn btn-primary btn-xl" href="contact.html">
-                    Let’s Talk About Your Project
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-   <footer class="py-4">
-    <div class="container px-4 px-lg-5 text-center">
-        <div class="mb-3">
-            <a
-                href="https://www.instagram.com/pinkkarddesign/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Follow PinkkardDesign on Instagram
-                <span class="visually-hidden">(opens in a new tab)</span>
-            </a>
-        </div>
-
-        <nav
-            aria-label="Footer navigation"
-            class="d-flex flex-wrap justify-content-center gap-3 mb-3"
-        >
-            <a href="contact.html">Contact</a>
-            <a href="terms.html">Terms &amp; Conditions</a>
-            <a href="privacy.html">Privacy Policy</a>
         </nav>
 
-        <a href="#cookie-preferences" class="cookie-preferences">
-    Cookie Preferences
-</a>
+        <!-- Main Content -->
+        <main id="main-content" tabindex="-1">
+            <!-- Masthead -->
+            <header class="masthead masthead-home">
+                <div class="container px-4 px-lg-5 h-100">
+                    <div
+                        class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center"
+                    >
+                        <div class="col-lg-9 align-self-end">
+                            <h1 class="text-white fw-bold">
+                                Websites Built Around You
+                            </h1>
 
-        <div class="small text-muted">
-            Copyright &copy; 2026 PinkkardDesign LLC
-        </div>
-    </div>
-</footer>
+                            <hr class="divider" />
+                        </div>
 
-    <!-- Bootstrap handles the mobile navigation -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+                        <div class="col-lg-8 align-self-baseline">
+                            <p class="intro-copy text-white mb-4">
+                                Hey, I’m Janekia! A website designer and
+                                consultant based in Charlotte, NC, serving
+                                clients nationwide. I offer affordable website
+                                design for small businesses and individuals.
+                                Whether you need a new website, help fixing an
+                                existing one, or guidance on where to start,
+                                we’ll figure it out together.
+                            </p>
+
+                            <a class="btn btn-primary btn-xl" href="#about">
+                                See How I Can Help
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- About PinkkardDesign -->
+            <section id="about" aria-labelledby="about-heading">
+                <div class="container px-4 px-lg-5 text-center">
+                    <p class="section-label text-muted mb-3">
+                        Welcome to PinkkardDesign
+                    </p>
+
+                    <h2 class="intro-heading mb-4" id="about-heading">
+                        Your Ideas. A Website That Fits.
+                    </h2>
+
+                    <hr class="divider" />
+
+                    <p class="intro-copy text-muted mb-4">
+                        PinkkardDesign is a Black-owned and woman-owned web
+                        design company based in Charlotte, NC. I created
+                        PinkkardDesign because I believe having a professional
+                        website shouldn't feel complicated, intimidating or out
+                        of reach.
+                    </p>
+
+                    <p class="intro-copy text-muted mb-4">
+                        Every business has its own personality, and I believe
+                        your website should reflect that. Whether you're a small
+                        business owner, an individual or someone bringing a new
+                        idea to life, I want your website to feel like yours,
+                        not like everyone else's.
+                    </p>
+
+                    <p class="intro-copy text-muted mb-4">
+                        I believe in keeping things personal, being upfront and
+                        making room for questions. After all, it's your website.
+                        You should feel comfortable being part of the process.
+                    </p>
+
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a class="btn btn-primary btn-xl" href="portfolio.html">
+                            Explore My Work
+                        </a>
+
+                        <a
+                            class="btn btn-outline-dark btn-xl"
+                            href="contact.html"
+                        >
+                            Let’s Talk
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How I Can Help -->
+            <section
+                class="page-section bg-light"
+                id="how-i-can-help"
+                aria-labelledby="help-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <div class="text-center">
+                        <p class="section-label text-muted mb-3">
+                            How I Can Help
+                        </p>
+
+                        <h2 class="intro-heading mb-4" id="help-heading">
+                            Where Are You Stuck?
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-5">
+                            Not everyone comes to me needing a brand-new
+                            website. Sometimes you just need a little help
+                            getting things together. Wherever you are in your
+                            website journey, let's see what we can do!
+                        </p>
+                    </div>
+
+                    <div class="row g-4 justify-content-center">
+                        <!-- Website Creation -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="approach-card h-100 p-4 text-center">
+                                <i
+                                    class="bi-lightbulb fs-1 text-primary mb-3 d-block"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4 mb-3">I need a website.</h3>
+
+                                <p class="text-muted">
+                                    Looking to hire someone to build a website
+                                    but don't know where to start?
+                                </p>
+
+                                <p class="text-muted mb-0">
+                                    I can help you organize your ideas, figure
+                                    out what your website needs and build
+                                    something that feels right for you and your
+                                    brand.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Website Repair -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="approach-card h-100 p-4 text-center">
+                                <i
+                                    class="bi-tools fs-1 text-primary mb-3 d-block"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4 mb-3">My website needs help.</h3>
+
+                                <p class="text-muted">
+                                    Ever find yourself searching for "fix my
+                                    website" because something just isn't
+                                    working?
+                                </p>
+
+                                <p class="text-muted mb-0">
+                                    I can take a look at your existing website,
+                                    figure out what's going wrong and recommend
+                                    repairs or improvements without necessarily
+                                    starting over.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- AI and DIY Website Support -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="approach-card h-100 p-4 text-center">
+                                <i
+                                    class="bi-laptop fs-1 text-primary mb-3 d-block"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4 mb-3">
+                                    I tried doing it myself.
+                                </h3>
+
+                                <p class="text-muted">
+                                    Started building a website using AI, Wix,
+                                    WordPress or another website builder and now
+                                    you're stuck?
+                                </p>
+
+                                <p class="text-muted mb-0">
+                                    Whether you need website builder support or
+                                    want to hire someone to finish your website,
+                                    I can help you pick up where you left off.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Website Consulting -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="approach-card h-100 p-4 text-center">
+                                <i
+                                    class="bi-chat-dots fs-1 text-primary mb-3 d-block"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4 mb-3">
+                                    I just need some guidance.
+                                </h3>
+
+                                <p class="text-muted">
+                                    Not sure what your website needs, what
+                                    platform to use or where to spend your
+                                    money?
+                                </p>
+
+                                <p class="text-muted mb-0">
+                                    As a website consultant, I can help you
+                                    explore your options, put together a plan
+                                    and make informed decisions before you
+                                    commit to anything.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- SEO and Website Visibility -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="approach-card h-100 p-4 text-center">
+                                <i
+                                    class="bi-search fs-1 text-primary mb-3 d-block"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4 mb-3">
+                                    Why isn't anyone finding my website?
+                                </h3>
+
+                                <p class="text-muted">
+                                    Not getting many visitors? Is your website
+                                    not showing up on Google? You've put time
+                                    and money into your website, but people
+                                    still aren't finding it.
+                                </p>
+
+                                <p class="text-muted mb-0">
+                                    I can take a look at your website, help
+                                    identify what might be holding it back and
+                                    recommend ways to improve its visibility. I
+                                    also offer affordable small business SEO
+                                    services to help more people discover your
+                                    business online.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Invitation -->
+                    <div class="text-center mt-5">
+                        <p class="intro-copy text-muted mb-4">
+                            Don't see your situation here? That's okay! Tell me
+                            what you're dealing with, and we'll take it from
+                            there.
+                        </p>
+
+                        <a class="btn btn-primary btn-xl" href="contact.html">
+                            Let's Figure It Out
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Website Services -->
+            <section
+                class="page-section"
+                id="website-services"
+                aria-labelledby="services-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <div class="text-center">
+                        <p class="section-label text-muted mb-3">
+                            Website Services
+                        </p>
+
+                        <h2 class="intro-heading mb-4" id="services-heading">
+                            Let's Make Your Website Work for You.
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-5">
+                            From getting your first website online to taking
+                            care of the one you already have, here's a little
+                            look at what I offer.
+                        </p>
+                    </div>
+
+                    <div class="row g-4 justify-content-center">
+                        <!-- Website Creation -->
+                        <div class="col-md-6">
+                            <div class="approach-card h-100 p-4">
+                                <div class="text-center">
+                                    <i
+                                        class="bi-display fs-1 text-primary mb-3 d-block"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <h3 class="h4 mb-3">Website Creation</h3>
+
+                                    <p class="text-muted">
+                                        Let's bring your ideas to life with a
+                                        website that looks and feels like you.
+                                    </p>
+                                </div>
+
+                                <hr />
+
+                                <ul class="text-muted mb-0">
+                                    <li>Custom website design</li>
+                                    <li>Small business website design</li>
+                                    <li>Personal website design</li>
+                                    <li>Responsive web design services</li>
+                                    <li>WordPress website design</li>
+                                    <li>E-commerce website design</li>
+                                    <li>One page website design</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Website Repair and Maintenance -->
+                        <div class="col-md-6">
+                            <div class="approach-card h-100 p-4">
+                                <div class="text-center">
+                                    <i
+                                        class="bi-tools fs-1 text-primary mb-3 d-block"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <h3 class="h4 mb-3">
+                                        Website Repair &amp; Maintenance
+                                    </h3>
+
+                                    <p class="text-muted">
+                                        Already have a website? I offer
+                                        pre-existing website maintenance,
+                                        whether your website was built by
+                                        another developer or you created it
+                                        yourself. Let's keep it working, looking
+                                        good and growing with you.
+                                    </p>
+                                </div>
+
+                                <hr />
+
+                                <ul class="text-muted mb-0">
+                                    <li>Website redesign services</li>
+                                    <li>Website repair services</li>
+                                    <li>Website maintenance services</li>
+                                    <li>Website troubleshooting</li>
+                                    <li>Website migration services</li>
+                                    <li>Web hosting</li>
+                                    <li>Website support services</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- SEO and Website Consulting -->
+                        <div class="col-md-6">
+                            <div class="approach-card h-100 p-4">
+                                <div class="text-center">
+                                    <i
+                                        class="bi-graph-up fs-1 text-primary mb-3 d-block"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <h3 class="h4 mb-3">
+                                        SEO &amp; Website Consulting
+                                    </h3>
+
+                                    <p class="text-muted">
+                                        Sometimes you need a fresh pair of eyes,
+                                        a little direction or a better plan for
+                                        your website.
+                                    </p>
+                                </div>
+
+                                <hr />
+
+                                <ul class="text-muted mb-0">
+                                    <li>Website audit services</li>
+                                    <li>Website usability audit</li>
+                                    <li>Website consulting services</li>
+                                    <li>Website planning services</li>
+                                    <li>
+                                        Affordable small business SEO services
+                                    </li>
+                                    <li>Website optimization services</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- AI and DIY Website Support -->
+                        <div class="col-md-6">
+                            <div class="approach-card h-100 p-4">
+                                <div class="text-center">
+                                    <i
+                                        class="bi-laptop fs-1 text-primary mb-3 d-block"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <h3 class="h4 mb-3">
+                                        AI &amp; DIY Website Support
+                                    </h3>
+
+                                    <p class="text-muted">
+                                        Building your own website doesn't mean
+                                        you have to do everything yourself.
+                                    </p>
+                                </div>
+
+                                <hr />
+
+                                <ul class="text-muted mb-0">
+                                    <li>AI website repair</li>
+                                    <li>Website builder support</li>
+                                    <li>
+                                        Mobile website optimization services
+                                    </li>
+                                    <li>Website speed optimization services</li>
+                                    <li>Website integration services</li>
+                                    <li>Website accessibility improvements</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Services and Contact Buttons -->
+                    <div class="text-center mt-5">
+                        <p class="intro-copy text-muted mb-4">
+                            Not sure which service you need? We can talk through
+                            your options and figure out what makes sense for
+                            your website.
+                        </p>
+
+                        <div
+                            class="d-flex flex-wrap justify-content-center gap-3"
+                        >
+                            <a
+                                class="btn btn-primary btn-xl"
+                                href="services.html"
+                            >
+                                Explore Website Services
+                            </a>
+
+                            <a
+                                class="btn btn-outline-dark btn-xl"
+                                href="contact.html"
+                            >
+                                Let's Talk
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Meet the Designer -->
+            <section
+                class="page-section bg-light"
+                id="meet-the-designer"
+                aria-labelledby="designer-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8 text-center">
+                            <p class="section-label text-muted mb-3">
+                                Meet the Designer
+                            </p>
+
+                            <h2
+                                class="intro-heading mb-4"
+                                id="designer-heading"
+                            >
+                                Hi, I’m Janekia.
+                            </h2>
+
+                            <hr class="divider" />
+
+                            <p class="intro-copy text-muted mb-4">
+                                I'm the owner and website designer behind
+                                PinkkardDesign. As a small business owner
+                                myself, I know how much time, care and energy
+                                goes into building something of your own. That's
+                                one of the reasons I enjoy helping others bring
+                                their ideas to life.
+                            </p>
+
+                            <p class="intro-copy text-muted mb-4">
+                                I'm naturally curious, I enjoy figuring out how
+                                things work, and I love a good challenge. For
+                                me, building a website isn't just about making
+                                something look pretty. It's about creating
+                                something that works, serves a purpose and makes
+                                sense for the person using it.
+                            </p>
+
+                            <p class="intro-copy text-muted mb-4">
+                                When you work with PinkkardDesign, you're
+                                working directly with me. Ask questions, share
+                                your ideas, change your mind or tell me when
+                                something doesn't quite feel right. You don't
+                                have to speak tech, and you definitely don't
+                                need to have everything figured out. That's what
+                                I'm here for!
+                            </p>
+
+                            <p class="intro-copy text-muted mb-4">
+                                Of course, I can't take all the credit. I have a
+                                very dedicated office manager named Sugalite, my
+                                rescue pup. She specializes in supervising naps,
+                                requesting snack breaks and making sure I don't
+                                spend too much time staring at a computer. Her
+                                productivity is questionable, but her company is
+                                unmatched.
+                            </p>
+
+                            <!-- Meet the Office Manager -->
+                            <figure class="text-center mt-4 mb-0">
+                                <img
+                                    src="/src/assets/lil_sugalite%20_glasses.webp"
+                                    alt="Sugalite, Janekia’s rescue pup"
+                                    class="img-fluid rounded"
+                                    width="840"
+                                    height="1119"
+                                    style="max-width: 420px; height: auto"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+
+                                <figcaption class="mt-3">
+                                    <p class="fw-bold mb-1">
+                                        Sugalite — Office Manager
+                                    </p>
+
+                                    <p class="text-muted mb-0">
+                                        Head of naps, snacks and employee
+                                        morale.
+                                    </p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- A Personal Approach -->
+            <section
+                class="page-section"
+                id="personal-approach"
+                aria-labelledby="approach-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <div class="text-center">
+                        <h2 class="intro-heading mb-4" id="approach-heading">
+                            A Personal Approach to Your Website
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-5">
+                            Every project is a little different, and that's
+                            okay! Whether we're building something new or
+                            working with what you already have, I like to keep
+                            things simple, collaborative and clear.
+                        </p>
+                    </div>
+
+                    <div class="row g-4 justify-content-center">
+                        <!-- Discovery -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="approach-card h-100 p-4 text-center">
+                                <i
+                                    class="bi-chat-dots fs-1 text-primary mb-3 d-block"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4 mb-3">Let's Talk It Through</h3>
+
+                                <p class="text-muted mb-0">
+                                    First, I want to hear from you. Tell me
+                                    about your ideas, your goals, what's working
+                                    and what isn't. Don't worry if your thoughts
+                                    are all over the place. We'll sort through
+                                    them together.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Website Planning -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="approach-card h-100 p-4 text-center">
+                                <i
+                                    class="bi-clipboard-check fs-1 text-primary mb-3 d-block"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4 mb-3">Let's Make a Plan</h3>
+
+                                <p class="text-muted mb-0">
+                                    Once I understand what you need, my website
+                                    planning services can help us figure out the
+                                    next steps, what the project involves and
+                                    what fits your budget. I want you to
+                                    understand what we're doing and why before
+                                    we get started.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Implementation and Review -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="approach-card h-100 p-4 text-center">
+                                <i
+                                    class="bi-check2-circle fs-1 text-primary mb-3 d-block"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4 mb-3">Let's Make It Happen</h3>
+
+                                <p class="text-muted mb-0">
+                                    Whether that means building, fixing or
+                                    improving your website, I'll keep you
+                                    involved along the way. We'll review the
+                                    work, test what needs testing and make sure
+                                    you're comfortable with the results.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Consulting Option -->
+                    <div class="text-center mt-5">
+                        <p class="intro-copy text-muted mb-0">
+                            Just looking for advice? That's fine too! My website
+                            consulting services are available even if you're not
+                            ready to have a website built. Sometimes a good plan
+                            and a little direction are all you need to take the
+                            next step yourself.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Training and Certificates -->
+            <section
+                class="page-section bg-light"
+                id="training-certificates"
+                aria-labelledby="training-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <div class="text-center">
+                        <p class="section-label text-muted mb-3">
+                            Learning &amp; Growing
+                        </p>
+
+                        <h2 class="intro-heading mb-4" id="training-heading">
+                            Always Learning, Always Improving.
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-4">
+                            Technology doesn't sit still, and neither do I! I'm
+                            always looking for ways to improve my skills and
+                            learn something new. From responsive web design
+                            services to technical SEO services, I enjoy bringing
+                            what I've learned into PinkkardDesign.
+                        </p>
+
+                        <p class="intro-copy text-muted mb-5">
+                            Here are some of the courses and training programs
+                            I've completed along the way.
+                        </p>
+                    </div>
+
+                    <div class="row g-4 justify-content-center">
+                        <!-- Nucamp Certificates -->
+                        <div class="col-lg-6">
+                            <div class="approach-card h-100 p-4">
+                                <div class="text-center">
+                                    <i
+                                        class="bi-code-slash fs-1 text-primary mb-3 d-block"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <h3 class="h4 mb-2">Web Development</h3>
+
+                                    <p class="text-muted">Nucamp</p>
+                                </div>
+
+                                <hr />
+
+                                <ul class="text-muted mb-0">
+                                    <li class="mb-3">
+                                        <a
+                                            href="/src/certificates/HTML,_CSS_and_JavaScript-HTML,_CSS_and_JavaScript_Course_Certificate_3847.pdf"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            Web Development Fundamentals
+                                            Bootcamp (2020)
+
+                                            <span class="visually-hidden">
+                                                (opens in a new tab)
+                                            </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="mb-3">
+                                        <a
+                                            href="/src/certificates/Front_End_Web_UI_Frameworks_and_Tools_Bootstrap_4-Front_End_Web_and_Mobile_Development_Certificate_11392 (1).pdf"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            Front-End Web and Mobile Development
+                                            Bootcamp (2021)
+
+                                            <span class="visually-hidden">
+                                                (opens in a new tab)
+                                            </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="mb-3">
+                                        <a
+                                            href="/src/certificates/Dynamic_with_React-React_Course_Certificate_11395.pdf"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            Front-End Web Development: React
+                                            (2021)
+
+                                            <span class="visually-hidden">
+                                                (opens in a new tab)
+                                            </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="mb-3">
+                                        <a
+                                            href="/src/certificates/Front_End_Web_UI_Frameworks_and_Tools_Bootstrap_4-React_Native_Course_Certificate_11391.pdf"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            Front-End Web Development: React
+                                            Native (2021)
+
+                                            <span class="visually-hidden">
+                                                (opens in a new tab)
+                                            </span>
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a
+                                            href="/src/certificates/Backend_with_NodeJS-Full_Stack_Web_and_Mobile_Development_Certificate_11394.pdf"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            Full Stack Web and Mobile
+                                            Development Bootcamp (2021)
+
+                                            <span class="visually-hidden">
+                                                (opens in a new tab)
+                                            </span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Additional Training -->
+                        <div class="col-lg-6">
+                            <div class="d-flex flex-column gap-4 h-100">
+                                <!-- Simplilearn -->
+                                <div class="approach-card p-4 flex-fill">
+                                    <div class="text-center">
+                                        <i
+                                            class="bi-laptop fs-1 text-primary mb-3 d-block"
+                                            aria-hidden="true"
+                                        ></i>
+
+                                        <h3 class="h4 mb-2">
+                                            Continued Development Training
+                                        </h3>
+
+                                        <p class="text-muted">Simplilearn</p>
+                                    </div>
+
+                                    <hr />
+
+                                    <ul class="text-muted mb-0">
+                                        <li>
+                                            <a
+                                                href="/src/certificates/simplilearn-fullstack-course.pdf"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                            >
+                                                Free Full Stack Developer Course
+                                                (2026)
+
+                                                <span class="visually-hidden">
+                                                    (opens in a new tab)
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Semrush Academy -->
+                                <div class="approach-card p-4 flex-fill">
+                                    <div class="text-center">
+                                        <i
+                                            class="bi-search fs-1 text-primary mb-3 d-block"
+                                            aria-hidden="true"
+                                        ></i>
+
+                                        <h3 class="h4 mb-2">
+                                            Search Engine Optimization
+                                        </h3>
+
+                                        <p class="text-muted">
+                                            Semrush Academy
+                                        </p>
+                                    </div>
+
+                                    <hr />
+
+                                    <ul class="text-muted mb-0">
+                                        <li>
+                                            <a
+                                                href="/src/certificates/semrush_seo_certificate.pdf"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                            >
+                                                Semrush SEO Crash Course with
+                                                Brian Dean (2026)
+
+                                                <span class="visually-hidden">
+                                                    (opens in a new tab)
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Frequently Asked Questions -->
+            <section
+                class="page-section"
+                id="faq"
+                aria-labelledby="faq-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <div class="text-center">
+                        <p class="section-label text-muted mb-3">
+                            Frequently Asked Questions
+                        </p>
+
+                        <h2 class="intro-heading mb-4" id="faq-heading">
+                            Got Questions? Let's Talk Websites.
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-5">
+                            There's a lot that goes into having a website, and
+                            you might have questions beyond just getting one
+                            built. Let's go over a few things you might be
+                            wondering about.
+                        </p>
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-lg-9">
+                            <!-- Website Pricing -->
+                            <details class="approach-card p-4 mb-3">
+                                <summary class="fw-bold">
+                                    How much does it cost to build a website?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    The cost depends on what you need, the size
+                                    of your website and the features you'd like
+                                    to include. Things like e-commerce, custom
+                                    functionality and complex integrations can
+                                    affect the overall cost. I offer different
+                                    website design packages, and we'll discuss
+                                    your needs and budget before getting
+                                    started.
+                                </p>
+                            </details>
+
+                            <!-- Target Customers -->
+                            <details class="approach-card p-4 mb-3">
+                                <summary class="fw-bold">
+                                    What types of businesses and professionals
+                                    do you cater to?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    I work with small business owners,
+                                    entrepreneurs, freelancers, independent
+                                    professionals, creatives, nonprofit
+                                    organizations and individuals. Whether
+                                    you're promoting your services, selling
+                                    products or showcasing your work, I want to
+                                    help you create a website that fits your
+                                    goals.
+                                </p>
+                            </details>
+
+                            <!-- Business Size -->
+                            <details class="approach-card p-4 mb-3">
+                                <summary class="fw-bold">
+                                    Do you only work with small businesses?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    No! While I enjoy supporting small
+                                    businesses, PinkkardDesign also works with
+                                    individuals, organizations and established
+                                    businesses. What matters most is whether my
+                                    services are a good fit for your project's
+                                    needs.
+                                </p>
+                            </details>
+
+                            <!-- Mobile Optimization -->
+                            <details class="approach-card p-4 mb-3">
+                                <summary class="fw-bold">
+                                    How can I improve my website's performance
+                                    on mobile devices?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    My mobile website optimization services
+                                    focus on improving how your website looks,
+                                    loads and functions on mobile devices. This
+                                    can include reviewing navigation, layouts,
+                                    images, buttons and forms to create a better
+                                    customer experience.
+                                </p>
+                            </details>
+
+                            <!-- Website Usability Audit -->
+                            <details class="approach-card p-4 mb-3">
+                                <summary class="fw-bold">
+                                    What is a website usability audit?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    A website usability audit evaluates how easy
+                                    your website is to navigate and use. I look
+                                    at things like accessibility, navigation,
+                                    readability, mobile responsiveness and
+                                    customer experience to identify areas that
+                                    could be improved.
+                                </p>
+                            </details>
+
+                            <!-- Website Audit Process -->
+                            <details class="approach-card p-4 mb-3">
+                                <summary class="fw-bold">
+                                    How do you do a website audit?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    I start by reviewing your website's
+                                    structure, content, website performance,
+                                    accessibility and technical health. I also
+                                    look for SEO issues, broken links and
+                                    usability problems. From there, I can put
+                                    together recommendations to help you
+                                    understand what needs attention and why.
+                                </p>
+                            </details>
+
+                            <!-- Website Management -->
+                            <details class="approach-card p-4 mb-3">
+                                <summary class="fw-bold">
+                                    Can you help manage my website after it's
+                                    launched?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    Yes! My small business website management
+                                    services can help with ongoing maintenance,
+                                    content updates, troubleshooting and website
+                                    improvements. I also offer website hosting
+                                    and maintenance packages for clients who
+                                    need continued support.
+                                </p>
+                            </details>
+
+                            <!-- Pre-existing Website Maintenance -->
+                            <details class="approach-card p-4 mb-3">
+                                <summary class="fw-bold">
+                                    Can you maintain a website you didn't build?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    Absolutely! I offer website maintenance
+                                    services for pre-existing websites,
+                                    including websites built by other developers
+                                    and DIY website builders. Depending on your
+                                    website's platform and condition, I can help
+                                    with content updates, troubleshooting,
+                                    ongoing maintenance and website
+                                    improvements.
+                                </p>
+                            </details>
+
+                            <!-- Search Engine Optimization -->
+                            <details class="approach-card p-4 mb-0">
+                                <summary class="fw-bold">
+                                    Can you help improve my website's visibility
+                                    on Google?
+                                </summary>
+
+                                <p class="text-muted mt-3 mb-0">
+                                    Yes! My affordable small business SEO
+                                    services focus on identifying SEO issues,
+                                    improving website content, reviewing
+                                    technical performance and helping search
+                                    engines better understand your website. SEO
+                                    takes time, and while rankings aren't
+                                    guaranteed, we can work toward improving
+                                    your online visibility.
+                                </p>
+                            </details>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <p class="intro-copy text-muted mb-0">
+                            Have a question I haven't answered? Don't be shy!
+                            Let's talk about it.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Invitation -->
+            <section
+                class="page-section bg-light"
+                id="contact-invitation"
+                aria-labelledby="contact-heading"
+            >
+                <div class="container px-4 px-lg-5 text-center">
+                    <p class="section-label text-muted mb-3">
+                        Let's Get Started
+                    </p>
+
+                    <h2 class="intro-heading mb-4" id="contact-heading">
+                        Let's Figure It Out Together.
+                    </h2>
+
+                    <hr class="divider" />
+
+                    <p class="intro-copy text-muted mb-4">
+                        Looking for a website designer, a website consultant or
+                        just someone who can help you make sense of your
+                        website? I'd love to hear from you.
+                    </p>
+
+                    <p class="intro-copy text-muted mb-4">
+                        You don't need to have a perfect plan, all your content
+                        ready or even know exactly what you need. Tell me a
+                        little about what you're working on, and we'll figure
+                        out where to go from there.
+                    </p>
+
+                    <p class="intro-copy text-muted mb-4">
+                        Based in Charlotte, NC, and working with clients
+                        nationwide.
+                    </p>
+
+                    <a class="btn btn-primary btn-xl" href="contact.html">
+                        Let's Talk About Your Project
+                    </a>
+                </div>
+            </section>
+        </main>
+
+      <!-- Footer -->
+        <footer class="py-5 bg-light border-top" id="site-footer">
+            <div class="container px-4 px-lg-5">
+                <div class="row g-4">
+                    <div class="col-md-6 text-center text-md-start">
+                        <h2 class="h4">PinkkardDesign</h2>
+
+                        <p class="fw-bold mb-2">
+                            Website Design, Consulting &amp; SEO
+                        </p>
+
+                        <p class="text-muted">
+                            Black-owned and woman-owned web design company.
+                        </p>
+
+                        <p class="text-muted mb-2">
+                            <i
+                                class="bi bi-geo-alt me-2"
+                                aria-hidden="true"
+                            ></i>
+                            Based in Charlotte, NC
+                        </p>
+
+                        <p class="text-muted">Serving clients nationwide</p>
+
+                        <p class="mb-2">
+                            <i
+                                class="bi bi-envelope me-2"
+                                aria-hidden="true"
+                            ></i>
+                            <a href="mailto:info@pinkkarddesign.com">
+                                info@pinkkarddesign.com
+                            </a>
+                        </p>
+
+                        <a
+                            href="https://www.instagram.com/pinkkarddesign/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Follow PinkkardDesign on Instagram
+                            <span class="visually-hidden">
+                                (opens in a new tab)
+                            </span>
+                        </a>
+                    </div>
+
+                    <div class="col-md-6 text-center text-md-start">
+                        <h2 class="h5" id="footer-nav-heading">
+                            Explore PinkkardDesign
+                        </h2>
+
+                        <nav aria-labelledby="footer-nav-heading">
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <a href="index.html">Home</a>
+                                </li>
+
+                                <li class="mb-2">
+                                    <a href="services.html">Services</a>
+                                </li>
+
+                                <li class="mb-2">
+                                    <a href="featuredproject.html">
+                                        Featured Project
+                                    </a>
+                                </li>
+
+                                <li class="mb-2">
+                                    <a href="portfolio.html">Portfolio</a>
+                                </li>
+
+                                <li class="mb-2">
+                                    <a href="contact.html" aria-current="page">
+                                        Contact
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+
+                <hr class="my-4" />
+
+                <nav
+                    class="d-flex flex-wrap justify-content-center gap-3 mb-3"
+                    aria-label="Legal and privacy navigation"
+                >
+                    <a href="terms.html">Terms &amp; Conditions</a>
+
+                    <a href="privacy.html">Privacy Policy</a>
+
+                </nav>
+
+                <div class="small text-muted text-center">
+                    Copyright &copy; 2026 PinkkardDesign LLC
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bootstrap handles the mobile navigation -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+            crossorigin="anonymous"
+        ></script>
+    </body>
 </html>

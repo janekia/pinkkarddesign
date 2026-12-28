@@ -1,460 +1,2426 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Explore affordable website services, including custom website design, website repair, maintenance, consulting and SEO for individuals and businesses."
+        />
 
-   
+        <meta name="author" content="Janekia Pinkard" />
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-        name="description"
-        content="Small business website design, redesign, e-commerce, hosting, WordPress support, on-page SEO, logo help, and domain services from PinkkardDesign."
-    />
-    <meta name="author" content="Janekia Pinkard" />
+        <title>
+            Website Design, Maintenance &amp; SEO Services | PinkkardDesign
+        </title>
 
-    <title>Website Design, Redesign &amp; Hosting | PinkkardDesign</title>
+        <link rel="canonical" href="https://pinkkarddesign.com/services" />
 
-    <link rel="canonical" href="https://pinkkarddesign.com/services" />
-    <link rel="icon" type="image/png" href="/src/assets/favicon-32x32.png" />
+        <!-- Favicon -->
+        <link
+            rel="icon"
+            type="image/png"
+            href="/src/assets/favicon-32x32.png"
+        />
 
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
-        rel="stylesheet"
-    />
-    <link
-        href="https://fonts.googleapis.com/css?family=Merriweather+Sans:400,700"
-        rel="stylesheet"
-    />
-    <link
-        href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic"
-        rel="stylesheet"
-    />
+        <!-- Bootstrap Icons -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+            rel="stylesheet"
+        />
 
-    <!-- Social sharing preview -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="PinkkardDesign" />
-    <meta
-        property="og:title"
-        content="Small Business Website Design Services | PinkkardDesign"
-    />
-    <meta
-        property="og:description"
-        content="Website design, redesign, e-commerce, hosting, WordPress support, and SEO for small businesses. Let’s talk about your project."
-    />
-    <meta property="og:url" content="https://pinkkarddesign.com/services" />
-    <meta
-        property="og:image"
-        content="https://pinkkarddesign.com/src/assets/services-masthead.jpg"
-    />
-    <meta
-        property="og:image:alt"
-        content="PinkkardDesign homepage masthead"
-    />
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link href="css/styles.css" rel="stylesheet" />
+        <link
+            href="https://fonts.googleapis.com/css?family=Merriweather+Sans:400,700&amp;display=swap"
+            rel="stylesheet"
+        />
 
-    <style>
-        #mainNav {
-            background-color: white;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-        }
+        <link
+            href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic&amp;display=swap"
+            rel="stylesheet"
+        />
 
-        #mainNav .navbar-brand,
-        #mainNav .navbar-nav .nav-item .nav-link {
-            color: #212529 !important;
-        }
+        <!-- Open Graph -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="PinkkardDesign" />
+        <meta property="og:locale" content="en_US" />
 
-        #mainNav .navbar-nav .nav-item .nav-link:hover,
-        #mainNav .navbar-nav .nav-item .nav-link:focus {
-            color: var(--bs-primary, #f4623a) !important;
-        }
+        <meta
+            property="og:title"
+            content="Website Design, Maintenance &amp; SEO Services | PinkkardDesign"
+        />
 
-        #services {
-            scroll-margin-top: 5rem;
-        }
+        <meta
+            property="og:description"
+            content="Explore affordable website services, including custom website design, website repair, maintenance, consulting and SEO for individuals and businesses."
+        />
 
-        .service-price-card {
-            height: 100%;
-            padding: 1.75rem;
-            background: #fff;
-            border: 1px solid #e9ecef;
-            border-radius: 1rem;
-        }
+        <meta property="og:url" content="https://pinkkarddesign.com/services" />
 
-        .service-price-card p {
-            line-height: 1.7;
-        }
+        <meta
+            property="og:image"
+            content="https://pinkkarddesign.com/src/assets/services-masthead.webp"
+        />
 
-        .service-price,
-        .hosting-price {
-            display: block;
-            color: var(--bs-primary, #f4623a);
-            font-size: 1.6rem;
-            font-weight: 700;
-        }
+        <meta
+            property="og:image:alt"
+            content="PinkkardDesign website services masthead"
+        />
 
-        .hosting-price {
-            font-size: 1.25rem;
-            margin-right: 0.35rem;
-        }
-    </style>
+        <!-- X / Twitter Card -->
+        <meta name="twitter:card" content="summary_large_image" />
 
-            <!-- Cookie Consent CSS -->
-        <link rel="stylesheet" href="css/cookie-consent.css">
+        <meta
+            name="twitter:title"
+            content="Website Design, Maintenance &amp; SEO Services | PinkkardDesign"
+        />
 
-        <!-- Cookie Consent JavaScript -->
-        <script src="js/cookie-consent.js"></script>
+        <meta
+            name="twitter:description"
+            content="Explore affordable website services, including custom website design, website repair, maintenance, consulting and SEO for individuals and businesses."
+        />
 
- 
-</head>
+        <meta
+            name="twitter:image"
+            content="https://pinkkarddesign.com/src/assets/services-masthead.webp"
+        />
 
-<body id="page-top">
-    <nav
-        class="navbar navbar-expand-lg navbar-light fixed-top py-3"
-        id="mainNav"
-        aria-label="Main navigation"
-    >
-        <div class="container px-4 px-lg-5">
-            <a class="navbar-brand" href="index.html">PinkkardDesign</a>
+        <meta
+            name="twitter:image:alt"
+            content="PinkkardDesign website services masthead"
+        />
+        <!-- Preload services background image -->
+        <link
+            rel="preload"
+            as="image"
+            href="/src/assets/services-masthead.webp"
+            fetchpriority="high"
+        />
 
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarResponsive"
-                aria-controls="navbarResponsive"
-                aria-expanded="false"
-                aria-label="Toggle navigation"
-            >
-                <span class="navbar-toggler-icon"></span>
-            </button>
+        <!-- Core theme CSS (includes Bootstrap) -->
+        <link href="css/styles.css" rel="stylesheet" />
 
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto my-2 my-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="portfolio.html">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="featuredproject.html">Featured Project</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a
-                            class="nav-link dropdown-toggle"
-                            href="#"
-                            id="contactDropdown"
-                            role="button"
-                            data-bs-toggle="dropdown"
-                            aria-expanded="false"
-                        >
-                            Contact
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="contactDropdown">
-                            <li>
-                                <a class="dropdown-item" href="contact.html">
-                                    Contact Me
-                                </a>
-                            </li>
-                            <li>
-                                <a class="dropdown-item" href="terms.html">
-                                    Terms &amp; Conditions
-                                </a>
-                            </li>
-                            <li>
-                                <a class="dropdown-item" href="privacy.html">
-                                    Privacy Policy
-                                </a>
-                            </li>
-                        </ul>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+        <style>
+            #mainNav {
+                background-color: white;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            }
 
-    <main>
-        <header class="masthead masthead-services">
-            <div class="container px-4 px-lg-5 h-100">
-                <div class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center">
-                    <div class="col-lg-9 align-self-end">
-                        <h1 class="text-white fw-bold">
-                            Website Design Services for Small Businesses
-                        </h1>
-                        <hr class="divider" />
-                    </div>
+            #mainNav .navbar-brand,
+            #mainNav .navbar-nav .nav-item .nav-link {
+                color: #212529 !important;
+            }
 
-                    <div class="col-lg-8 align-self-baseline">
-                        <p class="text-white-75 mb-5">
-                            Need a first website, a refresh, or a place to sell online?
-                            I’ll help you find the right next step and make a plan that
-                            fits your business.
-                        </p>
-                        <a class="btn btn-primary btn-xl" href="#services">
-                            Explore Services &amp; Prices
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </header>
+            #mainNav .navbar-nav .nav-item .nav-link:hover,
+            #mainNav .navbar-nav .nav-item .nav-link:focus {
+                color: var(--bs-primary, #f4623a) !important;
+            }
 
-        <section class="page-section" id="services" aria-labelledby="services-heading">
-            <div class="container px-4 px-lg-5">
-                <h2 class="text-center mt-0" id="services-heading">
-                    Website Design, Support &amp; Pricing
-                </h2>
-                <hr class="divider" />
-                <p class="text-center text-muted mx-auto mb-5" style="max-width: 760px;">
-                    I offer small business website design, website redesign services,
-                    e-commerce website design, responsive web design, website hosting
-                    and maintenance, WordPress support, and on-page SEO. Every project
-                    starts with a conversation about what you need.
-                </p>
+            #services,
+            #repair-maintenance,
+            #seo-consulting,
+            #ai-diy-support,
+            #additional-services,
+            #faq {
+                scroll-margin-top: 5rem;
+            }
 
-                <div class="row g-4">
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-file-earmark fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Landing Page Website</h3>
-                            <p class="text-muted">A custom, responsive one-page website for your business, service, or project.</p>
-                            <p class="mb-0">One page</p>
-                            <p class="service-price mb-3">$450</p>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            .service-price-card {
+                height: 100%;
+                padding: 1.75rem;
+                background: #fff;
+                border: 1px solid #e9ecef;
+                border-radius: 1rem;
+            }
 
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-arrow-repeat fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Website Redesign / Revamp</h3>
-                            <p class="text-muted">Give an existing website a fresh look, clearer layout, and an easier experience for visitors.</p>
-                            <p class="mb-0">Up to 4 pages</p>
-                            <p class="service-price mb-3">$750</p>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            .service-price-card p {
+                line-height: 1.7;
+            }
 
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-laptop fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Multi-Page Website</h3>
-                            <p class="text-muted">A responsive website with room for the important parts of your business, brand, or organization.</p>
-                            <p class="mb-0">Up to 4 pages</p>
-                            <p class="service-price mb-3">$750</p>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            .service-price,
+            .hosting-price {
+                display: block;
+                color: var(--bs-primary, #f4623a);
+                font-size: 1.6rem;
+                font-weight: 700;
+            }
 
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-cart fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">E-commerce Website Design</h3>
-                            <p class="text-muted">Shopify or WooCommerce store setup with a responsive design for browsing and buying on phones and computers.</p>
-                            <p class="mb-0">Up to 2 pages</p>
-                            <p class="service-price mb-3">$950</p>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            .hosting-price {
+                font-size: 1.25rem;
+                margin-right: 0.35rem;
+            }
 
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-search fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">On-Page SEO</h3>
-                            <p class="text-muted">Improve the page titles, descriptions, and on-page details that help search engines understand your website.</p>
-                            <p class="mb-0">SEO setup</p>
-                            <p class="service-price mb-3">$350</p>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            /* Section Headings */
+            .intro-heading {
+                font-size: clamp(2.25rem, 5vw, 3.75rem);
+                line-height: 1.15;
+            }
 
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-hdd-network fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Website Hosting &amp; Support</h3>
-                            <p class="text-muted">Hosting options depend on how your website is built. WordPress support and basic maintenance are available.</p>
-                            <div class="hosting-price-option">
-                                <p class="mb-0"><strong>Netlify hosting</strong></p>
-                                <span class="hosting-price">$20/month</span>
-                                <span class="text-muted">or</span>
-                                <span class="hosting-price">$210/year</span>
-                            </div>
-                            <div class="hosting-price-option mt-3">
-                                <p class="mb-0"><strong>WordPress hosting + basic maintenance</strong></p>
-                                <span class="hosting-price">$75/month</span>
-                            </div>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
-                </div>
+            .intro-copy {
+                max-width: 720px;
+                margin-left: auto;
+                margin-right: auto;
+                line-height: 1.8;
+            }
 
-                <p class="small text-muted text-center mt-4 mb-0">
-                    Third-party platform subscription fees are separate. Domain prices can vary
-                    by domain ending and registrar; I’ll confirm the current cost before purchase.
-                </p>
-            </div>
-        </section>
+            .section-label {
+                font-family: "Merriweather Sans", sans-serif;
+                font-size: 0.875rem;
+                font-weight: 700;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+            }
 
-        <section
-            class="page-section bg-light"
-            id="additional-services"
-            aria-labelledby="additional-services-heading"
-        >
-            <div class="container px-4 px-lg-5">
-                <h2 class="text-center mt-0" id="additional-services-heading">
-                    Additional Services
-                </h2>
-                <hr class="divider" />
-                <p class="text-center text-muted mx-auto mb-5" style="max-width: 740px;">
-                    Need a few extra touches? These add-ons can help your website feel
-                    complete and make it easier for visitors to connect with you.
-                </p>
+            /* Information Cards */
+            .approach-card {
+                height: 100%;
+                padding: 2rem;
+                background-color: #fff;
+                border: 1px solid #e9ecef;
+                border-radius: 1rem;
+            }
 
-                <div class="row g-4">
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-palette fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Brand &amp; Link Add-ons</h3>
-                            <ul class="text-muted">
-                                <li>Logo design help</li>
-                                <li>Favicon design for your website tab</li>
-                                <li>A custom link page to gather your important links</li>
-                            </ul>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            /* Frequently Asked Questions */
+            #faq summary {
+                cursor: pointer;
+                line-height: 1.6;
+            }
 
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-images fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Content &amp; Social Add-ons</h3>
-                            <ul class="text-muted">
-                                <li>Add video or images to your website</li>
-                                <li>Add client testimonials</li>
-                                <li>Connect your social media links</li>
-                            </ul>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            #faq summary:hover {
+                color: var(--bs-primary, #c51159);
+            }
 
-                    <div class="col-lg-4 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-envelope fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Contact &amp; Location Options</h3>
-                            <ul class="text-muted">
-                                <li>Contact form setup</li>
-                                <li>Display-only phone number or email</li>
-                                <li>Map embed for a public business location</li>
-                            </ul>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            #faq summary:focus-visible {
+                outline: 2px solid var(--bs-primary, #c51159);
+                outline-offset: 5px;
+                border-radius: 4px;
+            }
 
-                    <div class="col-lg-6 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-globe2 fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Domain Setup &amp; Registration</h3>
-                            <p class="text-muted">
-                                I can help set up a domain and register it for your website.
-                                Domain availability and cost depend on the name and extension.
-                            </p>
-                            <p class="mb-1">Domain setup</p>
-                            <p class="service-price mb-3">$20</p>
-                            <p class="mb-1 mt-3">Domain setup + registration</p>
-                            <p class="service-price mb-3">$35</p>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
+            #faq details[open] summary {
+                color: var(--bs-primary, #c51159);
+            }
 
-                    <div class="col-lg-6 col-md-6">
-                        <article class="service-price-card d-flex flex-column h-100">
-                            <div class="mb-2">
-                                <i class="bi-arrow-clockwise fs-1 text-primary" aria-hidden="true"></i>
-                            </div>
-                            <h3 class="h4">Domain Renewal</h3>
-                            <p class="text-muted">
-                                I can help you keep your domain registration up to date.
-                                Renewal costs vary by domain extension and registrar.
-                            </p>
-                            <p class="mb-1">Typical annual renewal</p>
-                            <p class="service-price mb-3">$30–$35/year</p>
-                            <a class="btn btn-primary mt-auto" href="contact.html">Contact</a>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
+            #faq details {
+                height: auto;
+            }
+        </style>
 
-        <section class="page-section" aria-labelledby="contact-heading">
-            <div class="container px-4 px-lg-5 text-center">
-                <h2 id="contact-heading">Not sure which option fits?</h2>
-                <p class="text-muted mt-3 mb-4">
-                    Tell me what you’re hoping to build or improve, and we can talk
-                    through it together.
-                </p>
-                <a class="btn btn-primary mt-auto" href="contact.html">
-                    Let’s Talk About Your Website
-                </a>
-            </div>
-        </section>
-    </main>
+        <!-- Google Analytics -->
+        <script src="js/analytics.js"></script>
 
+        <!-- Structured Data: Services Page -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                "@id": "https://pinkkarddesign.com/services#webpage",
+                "url": "https://pinkkarddesign.com/services",
+                "name": "Website Design, Maintenance & SEO Services | PinkkardDesign",
+                "description": "Explore affordable website services, including custom website design, website repair, maintenance, consulting and SEO for individuals and businesses.",
+                "inLanguage": "en-US",
+                "isPartOf": {
+                    "@id": "https://pinkkarddesign.com/#website"
+                },
+                "publisher": {
+                    "@id": "https://pinkkarddesign.com/#organization"
+                },
+                "about": {
+                    "@id": "https://pinkkarddesign.com/#organization"
+                },
+                "mainEntity": {
+                    "@id": "https://pinkkarddesign.com/#services"
+                }
+            }
+        </script>
+    </head>
 
-    <footer class="py-4">
-    <div class="container px-4 px-lg-5 text-center">
-        <div class="mb-3">
-            <a
-                href="https://www.instagram.com/pinkkarddesign/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Follow PinkkardDesign on Instagram
-                <span class="visually-hidden">(opens in a new tab)</span>
-            </a>
-        </div>
-
+    <body id="page-top">
+        <!-- Navigation -->
+        <a class="visually-hidden-focusable" href="#main-content">
+            Skip to main content
+        </a>
         <nav
-            aria-label="Footer navigation"
-            class="d-flex flex-wrap justify-content-center gap-3 mb-3"
+            class="navbar navbar-expand-lg navbar-light fixed-top py-3"
+            id="mainNav"
+            aria-label="Main navigation"
         >
-            <a href="contact.html">Contact</a>
-            <a href="terms.html">Terms &amp; Conditions</a>
-            <a href="privacy.html">Privacy Policy</a>
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html">PinkkardDesign</a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarResponsive"
+                    aria-controls="navbarResponsive"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto my-2 my-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#about"
+                                >About</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a
+                                class="nav-link"
+                                href="services.html"
+                                aria-current="page"
+                            >
+                                Services
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="portfolio.html"
+                                >Portfolio</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="featuredproject.html"
+                                >Featured Project</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </nav>
 
-                <a href="#cookie-preferences" class="cookie-preferences">
-                    Cookie Preferences
-                </a>
+        <main id="main-content" tabindex="-1">
+            <!-- Services Masthead -->
+            <header class="masthead masthead-services">
+                <div class="container px-4 px-lg-5 h-100">
+                    <div
+                        class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center"
+                    >
+                        <div class="col-lg-9 align-self-end">
+                            <h1 class="text-white fw-bold">
+                                Affordable Website Services. Real Solutions.
+                            </h1>
+                            <hr class="divider" />
+                        </div>
 
-        <div class="small text-muted">
-            Copyright &copy; 2026 PinkkardDesign LLC
-        </div>
-    </div>
-</footer>
+                        <div class="col-lg-8 align-self-baseline">
+                            <p class="intro-copy text-white mb-4">
+                                Building something new? Trying to fix what you
+                                already have? Or just not sure where to begin? I
+                                offer custom website design, technical support,
+                                maintenance, SEO and website consulting to help
+                                you move forward with confidence.
+                            </p>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+                            <a class="btn btn-primary btn-xl" href="#services">
+                                Explore Services &amp; Pricing
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Quick Service Navigation -->
+            <section
+                class="py-5 bg-light"
+                aria-labelledby="service-navigation-heading"
+            >
+                <div class="container px-4 px-lg-5 text-center">
+                    <h2 class="mb-3" id="service-navigation-heading">
+                        Find the Right Service for You
+                    </h2>
+
+                    <p class="text-muted mb-4">
+                        Explore my services, packages and pricing.
+                    </p>
+
+                    <nav aria-label="Service categories">
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-md-6 col-lg-4">
+                                <a
+                                    class="btn btn-primary w-100 py-3"
+                                    href="#services"
+                                >
+                                    <i
+                                        class="bi bi-window me-2"
+                                        aria-hidden="true"
+                                    ></i>
+                                    Website Creation
+                                </a>
+                            </div>
+
+                            <div class="col-md-6 col-lg-4">
+                                <a
+                                    class="btn btn-primary w-100 py-3"
+                                    href="#repair-maintenance"
+                                >
+                                    <i
+                                        class="bi bi-tools me-2"
+                                        aria-hidden="true"
+                                    ></i>
+                                    Repair &amp; Maintenance
+                                </a>
+                            </div>
+
+                            <div class="col-md-6 col-lg-4">
+                                <a
+                                    class="btn btn-primary w-100 py-3"
+                                    href="#seo-consulting"
+                                >
+                                    <i
+                                        class="bi bi-search me-2"
+                                        aria-hidden="true"
+                                    ></i>
+                                    SEO &amp; Consulting
+                                </a>
+                            </div>
+
+                            <div class="col-md-6 col-lg-4">
+                                <a
+                                    class="btn btn-primary w-100 py-3"
+                                    href="#ai-diy-support"
+                                >
+                                    <i
+                                        class="bi bi-display me-2"
+                                        aria-hidden="true"
+                                    ></i>
+                                    AI &amp; DIY Support
+                                </a>
+                            </div>
+
+                            <div class="col-md-6 col-lg-4">
+                                <a
+                                    class="btn btn-primary w-100 py-3"
+                                    href="#additional-services"
+                                >
+                                    <i
+                                        class="bi bi-gear me-2"
+                                        aria-hidden="true"
+                                    ></i>
+                                    Additional Services
+                                </a>
+                            </div>
+
+                            <div class="col-md-6 col-lg-4">
+                                <a
+                                    class="btn btn-primary w-100 py-3"
+                                    href="#faq"
+                                >
+                                    <i
+                                        class="bi bi-chat-dots me-2"
+                                        aria-hidden="true"
+                                    ></i>
+                                    Frequently Asked Questions
+                                </a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </section>
+
+            <!-- Website Creation -->
+            <section
+                class="page-section"
+                id="services"
+                aria-labelledby="services-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <!-- Section Introduction -->
+                    <div class="text-center mb-5">
+                        <p class="section-label text-primary mb-2">
+                            Website Creation
+                        </p>
+
+                        <h2 class="intro-heading mb-3" id="services-heading">
+                            Your Vision. Your Brand. Your Website.
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-3">
+                            From a professional personal website to a fully
+                            functional online store, I bring your ideas to life
+                            with affordable custom website design. My responsive
+                            web design services combine personality,
+                            functionality and ease of use.
+                        </p>
+
+                        <p class="intro-copy text-muted mb-0">
+                            Choose from custom-coded websites, WordPress and
+                            e-commerce solutions that fit your goals and budget.
+                        </p>
+                    </div>
+                    <!-- Website Design Packages -->
+                    <h3 class="text-center mb-4">Website Design Packages</h3>
+
+                    <div class="row g-4">
+                        <!-- Custom Bio Link Page -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi-link-45deg fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Custom Bio Link Page</h4>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $150
+                                </p>
+
+                                <p class="text-muted">
+                                    Bring your social profiles, content,
+                                    products and important links together in one
+                                    convenient place. Ideal for creators,
+                                    freelancers and entrepreneurs.
+                                </p>
+
+                                <ul class="text-muted mb-4">
+                                    <li>1 custom-designed page</li>
+                                    <li>
+                                        Up to 10 total links, including social
+                                        media
+                                    </li>
+                                    <li>Up to 10 images</li>
+                                    <li>Profile and brand information</li>
+                                    <li>Standard package inclusions</li>
+                                </ul>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Let's Get Started
+                                    <span class="visually-hidden">
+                                        with a Custom Bio Link Page
+                                    </span>
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- One-Page Website Design -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi-file-earmark-text fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>One-Page Website Design</h4>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $480
+                                </p>
+
+                                <p class="text-muted">
+                                    Make a strong first impression without the
+                                    complexity of multiple pages. A great choice
+                                    for personal brands, service providers and
+                                    new businesses.
+                                </p>
+
+                                <ul class="text-muted mb-4">
+                                    <li>1 custom-designed website page</li>
+                                    <li>Up to 10 images</li>
+                                    <li>Up to 2 social media links</li>
+                                    <li>Standard package inclusions</li>
+                                </ul>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Let's Get Started
+                                    <span class="visually-hidden">
+                                        with a One-Page Website
+                                    </span>
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Multi-Page Website Design -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-files fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+                                <h4>Multi-Page Website Design</h4>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $820
+                                </p>
+
+                                <p class="text-muted">
+                                    Build a more established online presence
+                                    with dedicated pages for your services,
+                                    story and more. Ideal for individuals and
+                                    businesses that need room to grow.
+                                </p>
+                                <ul class="text-muted mb-4">
+                                    <li>
+                                        Up to 4 custom-designed website pages
+                                    </li>
+                                    <li>Up to 10 images per website</li>
+                                    <li>Up to 2 social media links</li>
+                                    <li>Website navigation</li>
+                                    <li>Standard package inclusions</li>
+                                </ul>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Let's Get Started
+                                    <span class="visually-hidden">
+                                        with a Multi-Page Website
+                                    </span>
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- E-commerce Website Design -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi-cart fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>E-commerce Website Design</h4>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $995
+                                </p>
+
+                                <p class="text-muted">
+                                    Turn your products into an online shopping
+                                    experience with custom-coded, Shopify or
+                                    WooCommerce solutions that make browsing and
+                                    purchasing straightforward.
+                                </p>
+
+                                <ul class="text-muted mb-4">
+                                    <li>1 custom-designed website page</li>
+                                    <li>1 online storefront</li>
+                                    <li>Up to 10 simple products</li>
+                                    <li>Up to 4 images per product</li>
+                                    <li>Up to 10 general website images</li>
+                                    <li>Up to 3 product categories</li>
+                                    <li>Up to 2 social media links</li>
+                                    <li>1 standard payment gateway</li>
+                                    <li>Up to 2 standard shipping methods</li>
+                                    <li>Basic tax configuration</li>
+                                    <li>1 discount code</li>
+                                    <li>Standard shopping cart and checkout</li>
+                                    <li>Standard package inclusions</li>
+                                </ul>
+
+                                <p class="small text-muted mb-4">
+                                    Product variations, advanced functionality
+                                    and additional configurations are quoted
+                                    separately. Platform subscriptions and
+                                    third-party fees are not included.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Let's Get Started
+                                    <span class="visually-hidden">
+                                        with an E-commerce Website
+                                    </span>
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Standard Package Inclusions -->
+                    <div class="mt-5">
+                        <div class="text-center mb-4">
+                            <h3>More Than Just a Website</h3>
+
+                            <p class="intro-copy text-muted">
+                                Every website creation package includes the
+                                essentials for a professional, functional and
+                                user-friendly online presence.
+                            </p>
+                        </div>
+
+                        <div class="approach-card p-4">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <h4 class="h5">
+                                        Consultation &amp; Planning
+                                    </h4>
+                                    <p class="text-muted mb-0">
+                                        A clear project plan based on your
+                                        goals.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">
+                                        Custom Design &amp; Branding
+                                    </h4>
+                                    <p class="text-muted mb-0">
+                                        One initial design concept inspired by
+                                        your brand.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">Responsive Web Design</h4>
+                                    <p class="text-muted mb-0">
+                                        Designed for desktop, tablet and mobile
+                                        devices.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">
+                                        Content Editing &amp; Formatting
+                                    </h4>
+                                    <p class="text-muted mb-0">
+                                        Basic editing and organization of your
+                                        provided content.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">Image Optimization</h4>
+                                    <p class="text-muted mb-0">
+                                        Resizing, placement and optimization of
+                                        images within your package allowance.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">
+                                        Clickable Contact Information
+                                    </h4>
+                                    <p class="text-muted mb-0">
+                                        Direct email and phone links for easy
+                                        communication.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">Basic On-Page SEO</h4>
+                                    <p class="text-muted mb-0">
+                                        Page titles, meta descriptions, headings
+                                        and descriptive image alt text.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">
+                                        Basic Website Accessibility
+                                    </h4>
+                                    <p class="text-muted mb-0">
+                                        Readable content, appropriate headings
+                                        and accessible navigation.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">
+                                        Website Performance Optimization
+                                    </h4>
+                                    <p class="text-muted mb-0">
+                                        Basic improvements to loading speed and
+                                        resource efficiency.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">Two Revision Rounds</h4>
+                                    <p class="text-muted mb-0">
+                                        Two rounds of consolidated feedback
+                                        within the agreed scope.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">Testing &amp; Launch</h4>
+                                    <p class="text-muted mb-0">
+                                        Functionality and responsive layout
+                                        checks before going live.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <h4 class="h5">
+                                        14-Day Post-Launch Support
+                                    </h4>
+                                    <p class="text-muted mb-0">
+                                        Bug fixes related to the original
+                                        agreed-upon implementation.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <a class="btn btn-primary" href="contact.html">
+                            Start Your Website Project
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Website Repair & Maintenance -->
+            <section
+                class="page-section bg-light"
+                id="repair-maintenance"
+                aria-labelledby="repair-maintenance-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <!-- Section Introduction -->
+                    <div class="text-center mb-5">
+                        <p class="section-label text-primary mb-2">
+                            Website Repair &amp; Maintenance
+                        </p>
+
+                        <h2
+                            class="intro-heading mb-3"
+                            id="repair-maintenance-heading"
+                        >
+                            A Fresh Start Doesn't Always Mean Starting Over.
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-3">
+                            Outdated designs, broken features and technical
+                            frustrations shouldn't stand in your way. My website
+                            repair and maintenance services help you get more
+                            out of what you already have.
+                        </p>
+
+                        <p class="intro-copy text-muted mb-0">
+                            I work with existing websites, including those built
+                            by other developers or created using website
+                            builders.
+                        </p>
+                    </div>
+
+                    <!-- Repair and Improvement Services -->
+                    <h3 class="text-center mb-4">
+                        Repairs, Redesigns &amp; Technical Solutions
+                    </h3>
+
+                    <div class="row g-4">
+                        <!-- Website Redesign -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-layout-text-window fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Website Redesign</h4>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $820
+                                </p>
+
+                                <p class="text-muted">
+                                    Ready for a website makeover? My website redesign services refresh your look, improve navigation and create a better mobile experience while staying true to your brand.
+                                </p>
+
+                                <ul class="text-muted mb-4">
+                                    <li>
+                                        Redesign of up to four existing pages
+                                    </li>
+                                    <li>Responsive web design</li>
+                                    <li>Improved layout and navigation</li>
+                                    <li>Up to 10 website images</li>
+                                    <li>Up to two social media links</li>
+                                    <li>
+                                        Basic SEO and accessibility improvements
+                                    </li>
+                                    <li>Two rounds of revisions</li>
+                                    <li>Website testing and launch</li>
+                                    <li>
+                                        14-day bug-fix support for the agreed
+                                        scope
+                                    </li>
+                                </ul>
+
+                                <p class="small text-muted">
+                                    New pages, additional functionality,
+                                    migrations and extensive content creation
+                                    are quoted separately.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Let's Get Started
+                                    <span class="visually-hidden">
+                                        with website redesign</span
+                                    >
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Website Repair -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-tools fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Website Repair &amp; Troubleshooting</h4>
+
+                                <p class="service-price">Custom Quote</p>
+
+                                <p class="text-muted">
+                                    Broken forms, layout problems or features that no longer work? My website repair services address technical issues across custom-coded sites, WordPress and supported website builders.
+                                </p>
+
+                                <ul class="text-muted mb-4">
+                                    <li>Broken website functionality</li>
+                                    <li>Mobile and responsive design issues</li>
+                                    <li>Website layout and coding errors</li>
+                                    <li>Platform and plugin issues</li>
+                                    <li>Existing integration problems</li>
+                                    <li>Domain, SSL and connectivity issues</li>
+                                </ul>
+
+                                <p class="fw-bold mb-2">
+                                    Supported platforms include:
+                                </p>
+
+                                <p class="text-muted">
+                                    WordPress, WooCommerce, Wix, Squarespace,
+                                    Shopify and custom-coded websites.
+                                </p>
+
+                                <p class="small text-muted">
+                                    Pricing depends on the nature and complexity
+                                    of the problem. A paid technical assessment
+                                    may be required before a repair quote can be
+                                    provided. Services are subject to platform
+                                    capabilities and available access.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Let's Talk About Your Website
+                                    <span class="visually-hidden">
+                                        repair needs</span
+                                    >
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Technical Assessment -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-clipboard-check fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Website Technical Assessment</h4>
+
+                                <p class="service-price">$65</p>
+
+                                <p class="text-muted">
+                                    Not sure what's causing the problem? Through website troubleshooting, I'll investigate your reported issues, identify potential causes and recommend your next steps.
+                                </p>
+
+                                <ul class="text-muted mb-4">
+                                    <li>Assessment of one existing website</li>
+                                    <li>
+                                        Investigation of up to four reported
+                                        issues
+                                    </li>
+                                    <li>
+                                        Up to 60 minutes of technical assessment
+                                    </li>
+                                    <li>Documentation of findings</li>
+                                    <li>
+                                        Recommended solutions and next steps
+                                    </li>
+                                    <li>Repair quotes where possible</li>
+                                </ul>
+
+                                <p class="small text-muted">
+                                    This service covers investigation and
+                                    recommendations only. Repairs and additional
+                                    investigation are quoted separately. A
+                                    resolution or definitive diagnosis is not
+                                    guaranteed. The assessment fee is not
+                                    credited toward repair costs.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request an Assessment
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Website Migration -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-arrow-left-right fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Website Migration</h4>
+
+                                <p class="text-muted">
+                                    Moving to a different hosting provider? My website migration services help transfer your content, design and supported functionality to a new home.
+                                </p>
+
+                                <h5 class="h6">Static Website Migration</h5>
+
+                                <p class="hosting-price">Starting at $150</p>
+
+                                <ul class="text-muted">
+                                    <li>One existing static website</li>
+                                    <li>Up to 500 MB of website files</li>
+                                    <li>Up to three hours of migration work</li>
+                                </ul>
+
+                                <hr />
+
+                                <h5 class="h6">WordPress Website Migration</h5>
+
+                                <p class="hosting-price">Starting at $300</p>
+
+                                <ul class="text-muted">
+                                    <li>One existing WordPress website</li>
+                                    <li>Up to 2 GB of website data</li>
+                                    <li>One database</li>
+                                    <li>Up to six hours of migration work</li>
+                                </ul>
+
+                                <hr />
+
+                                <h5 class="h6">Both Packages Include</h5>
+
+                                <ul class="text-muted mb-4">
+                                    <li>
+                                        Pre-migration backup where supported
+                                    </li>
+                                    <li>
+                                        Website transfer and hosting
+                                        configuration
+                                    </li>
+                                    <li>
+                                        Post-migration functionality testing
+                                    </li>
+                                    <li>
+                                        14-day bug-fix support for
+                                        migration-related issues caused by
+                                        PinkkardDesign
+                                    </li>
+                                </ul>
+
+                                <p class="small text-muted">
+                                    Domain and SSL configuration, email
+                                    migration, existing website repairs,
+                                    redesigns and hosting fees are separate.
+                                    Complex migrations and incompatible
+                                    platforms require a custom quote.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request a Migration
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Ongoing Website Support -->
+                    <h3 class="text-center mt-5 mb-4">
+                        Keeping Things Running Smoothly
+                    </h3>
+
+                    <div class="row g-4">
+                        <!-- Website Maintenance -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-gear fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Website Maintenance</h4>
+
+                                <p class="service-price mb-1">$75/month</p>
+                                <p class="hosting-price">$900/year</p>
+
+                                <p class="text-muted">
+                                    Focus on what you do best while I handle routine updates and health checks. My website maintenance plans help keep your content current and identify potential issues.
+                                </p>
+
+                                <h5 class="h6">Monthly Inclusions</h5>
+
+                                <ul class="text-muted">
+                                    <li>
+                                        Up to 90 minutes of total maintenance
+                                        work
+                                    </li>
+                                    <li>
+                                        Up to 150 words of existing content
+                                        updates across two paragraphs
+                                    </li>
+                                    <li>
+                                        Up to five image updates or replacements
+                                    </li>
+                                    <li>Up to five existing link updates</li>
+                                    <li>
+                                        Business contact information and hours
+                                        updates
+                                    </li>
+                                    <li>
+                                        Minor content additions to existing
+                                        features
+                                    </li>
+                                    <li>Broken link scan</li>
+                                    <li>Basic functionality review</li>
+                                    <li>Routine website health check</li>
+                                    <li>
+                                        Problem identification and
+                                        recommendations
+                                    </li>
+                                </ul>
+
+                                <h5 class="h6">Plan Limitations</h5>
+
+                                <ul class="text-muted">
+                                    <li>
+                                        Up to two batches of requests per month
+                                    </li>
+                                    <li>Unused time does not roll over</li>
+                                    <li>
+                                        Additional eligible maintenance work is
+                                        $50/hour with prior approval
+                                    </li>
+                                </ul>
+
+                                <p class="small text-muted">
+                                    Hosting, technical repairs, WordPress
+                                    software updates, design changes, new pages,
+                                    new functionality and ongoing SEO services
+                                    are not included.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request Website Maintenance
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Website Hosting -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-server fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Website Hosting</h4>
+
+                                <p class="text-muted">
+                                    Every great website needs a place to call home. My web hosting services provide a foundation for static and WordPress sites, with infrastructure monitoring.
+                                </p>
+
+                                <h5 class="h6">
+                                    Static Website Hosting — Netlify
+                                </h5>
+
+                                <p class="service-price mb-1">$25/month</p>
+                                <p class="hosting-price">$280/year</p>
+
+                                <ul class="text-muted">
+                                    <li>One static website</li>
+                                    <li>5 GB of monthly bandwidth</li>
+                                    <li>100,000 monthly web requests</li>
+                                    <li>Content delivery network (CDN)</li>
+                                    <li>Hosting availability monitoring</li>
+                                </ul>
+
+                                <hr />
+
+                                <h5 class="h6">
+                                    WordPress Hosting — SiteGround
+                                </h5>
+
+                                <p class="service-price mb-1">$50/month</p>
+                                <p class="hosting-price">$580/year</p>
+
+                                <ul class="text-muted">
+                                    <li>One WordPress website</li>
+                                    <li>3 GB of storage</li>
+                                    <li>
+                                        60,000 inodes (files and directories)
+                                    </li>
+                                    <li>One database</li>
+                                    <li>
+                                        Automatic provider backups where
+                                        available
+                                    </li>
+                                    <li>Hosting availability monitoring</li>
+                                </ul>
+
+                                <p class="small text-muted">
+                                    Hosting covers website infrastructure and
+                                    availability. Website updates, maintenance,
+                                    technical repairs, domain registration, SSL
+                                    configuration and customer-requested
+                                    deployments are separate. Resource usage is
+                                    subject to hosting provider restrictions.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request Website Hosting
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Combined Hosting and Maintenance -->
+                        <div class="col-12">
+                            <article class="service-price-card">
+                                <div class="text-center mb-4">
+                                    <i
+                                        class="bi bi-hdd-network fs-1 text-primary mb-3"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <h4>
+                                        Website Hosting &amp; Maintenance
+                                        Packages
+                                    </h4>
+
+                                    <p class="intro-copy text-muted">
+                                    Simplify your website management with hosting and routine maintenance in one convenient package. Spend less time coordinating services and more time doing what matters to you.
+                                </p>
+                                </div>
+
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <div class="approach-card">
+                                            <h5>
+                                                Static Hosting + Maintenance
+                                            </h5>
+
+                                            <p class="service-price mb-1">
+                                                $100/month
+                                            </p>
+                                            <p class="hosting-price">
+                                                $1,180/year
+                                            </p>
+
+                                            <p class="text-muted mb-0">
+                                                Includes the complete static
+                                                hosting package and monthly
+                                                website maintenance plan.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <div class="approach-card">
+                                            <h5>
+                                                WordPress Hosting + Maintenance
+                                            </h5>
+
+                                            <p class="service-price mb-1">
+                                                $125/month
+                                            </p>
+                                            <p class="hosting-price">
+                                                $1,480/year
+                                            </p>
+
+                                            <p class="text-muted mb-0">
+                                                Includes the complete WordPress
+                                                hosting package and monthly
+                                                website maintenance plan.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <p class="small text-muted text-center mt-4">
+                                    All individual hosting and maintenance
+                                    allowances, limitations and exclusions apply
+                                    to combined packages.
+                                </p>
+
+                                <div class="text-center">
+                                    <a
+                                        class="btn btn-primary"
+                                        href="contact.html"
+                                    >
+                                        Request Hosting &amp; Maintenance
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <a class="btn btn-primary" href="contact.html">
+                            Let's Find the Right Support for You
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEO & Website Consulting -->
+            <section
+                class="page-section"
+                id="seo-consulting"
+                aria-labelledby="seo-consulting-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <!-- Section Introduction -->
+                    <div class="text-center mb-5">
+                        <p class="section-label text-primary mb-2">
+                            SEO &amp; Website Consulting
+                        </p>
+
+                        <h2
+                            class="intro-heading mb-3"
+                            id="seo-consulting-heading"
+                        >
+                            Be Seen. Be Found. Move Forward.
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-3">
+                            Having a great website is only part of the equation.
+                            Helping the right people discover it is just as
+                            important.
+                        </p>
+
+                        <p class="intro-copy text-muted mb-0">
+                            Through affordable small business SEO services,
+                            technical SEO services and website consulting, I
+                            help you uncover opportunities, improve search
+                            visibility and make informed decisions about your
+                            online presence.
+                        </p>
+                    </div>
+
+                    <!-- SEO Services -->
+                    <h3 class="text-center mb-4">
+                        Search Engine Optimization Services
+                    </h3>
+
+                    <div class="row g-4">
+                        <!-- SEO Audit -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-clipboard-check fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>SEO Audit</h4>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $100
+                                </p>
+
+                                <p class="text-muted">
+                                    Find out what's holding back your search
+                                    visibility. My website audit services
+                                    identify SEO issues, uncover opportunities
+                                    and provide actionable recommendations.
+                                </p>
+
+                                <h5 class="h6">What's Included</h5>
+
+                                <ul class="text-muted mb-4">
+                                    <li>
+                                        Review of one website with up to four
+                                        pages
+                                    </li>
+                                    <li>Page titles and meta descriptions</li>
+                                    <li>Heading structure and keyword usage</li>
+                                    <li>Search engine indexing review</li>
+                                    <li>Sitemap and canonical URL review</li>
+                                    <li>Broken link checks</li>
+                                    <li>
+                                        Website speed and mobile performance
+                                        review
+                                    </li>
+                                    <li>Structured data validation</li>
+                                    <li>
+                                        Google Search Console and Google
+                                        Analytics review, where available
+                                    </li>
+                                    <li>
+                                        Prioritized findings and recommendations
+                                    </li>
+                                </ul>
+
+                                <p class="small text-muted">
+                                    This service includes assessment and
+                                    recommendations only. SEO implementation,
+                                    website repairs, extensive keyword research,
+                                    competitor research and ongoing monitoring
+                                    are quoted separately.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request an SEO Audit
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Standard SEO -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-search fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Standard SEO</h4>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $300
+                                </p>
+
+                                <p class="text-muted">
+                                    Establish a stronger foundation for search
+                                    visibility through on-page optimization and
+                                    technical improvements that help search
+                                    engines understand your content.
+                                </p>
+
+                                <h5 class="h6">What's Included</h5>
+
+                                <ul class="text-muted mb-4">
+                                    <li>
+                                        Optimization of one website with up to
+                                        four pages
+                                    </li>
+                                    <li>Page titles and meta descriptions</li>
+                                    <li>
+                                        Heading structure and image alt text
+                                    </li>
+                                    <li>
+                                        Optimization using your provided
+                                        keywords
+                                    </li>
+                                    <li>
+                                        Up to 150 words of existing content
+                                        updates per page
+                                    </li>
+                                    <li>XML sitemap creation or updates</li>
+                                    <li>Robots.txt and canonical URL review</li>
+                                    <li>Broken link checks</li>
+                                    <li>
+                                        Website speed testing and basic
+                                        performance optimization
+                                    </li>
+                                    <li>Mobile website review</li>
+                                    <li>HTML and CSS validation</li>
+                                    <li>
+                                        Google Search Console setup and
+                                        verification
+                                    </li>
+                                    <li>
+                                        Sitemap submission and indexing review
+                                    </li>
+                                    <li>
+                                        Indexing requests for eligible pages
+                                    </li>
+                                </ul>
+
+                                <p class="small text-muted">
+                                    Keyword research, competitor analysis,
+                                    advanced technical repairs, new content
+                                    creation, Google Analytics setup, structured
+                                    data implementation and ongoing SEO
+                                    monitoring are not included.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request Standard SEO
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Advanced SEO -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-graph-up fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Advanced SEO</h4>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $1,500
+                                </p>
+
+                                <p class="text-muted">
+                                    Go beyond the basics with keyword research,
+                                    competitor analysis and a comprehensive
+                                    strategy for traditional search engines,
+                                    AI-powered search and direct answers.
+                                </p>
+
+                                <h5 class="h6">What's Included</h5>
+
+                                <ul class="text-muted">
+                                    <li>
+                                        Everything in the Standard SEO package
+                                    </li>
+                                    <li>
+                                        Optimization of one website with up to
+                                        four pages
+                                    </li>
+                                    <li>Research of up to 30 keywords</li>
+                                    <li>Analysis of up to three competitors</li>
+                                    <li>
+                                        Search intent and question-based keyword
+                                        research
+                                    </li>
+                                    <li>Strategic keyword placement</li>
+                                    <li>
+                                        Up to 500 words of content updates per
+                                        page, including limited FAQ content
+                                    </li>
+                                    <li>Google Analytics 4 setup</li>
+                                    <li>
+                                        Structured data implementation and
+                                        validation
+                                    </li>
+                                    <li>
+                                        Generative Engine Optimization (GEO)
+                                    </li>
+                                    <li>Answer Engine Optimization (AEO)</li>
+                                    <li>Local SEO recommendations</li>
+                                    <li>Backlink analysis</li>
+                                    <li>Initial SEO performance baseline</li>
+                                </ul>
+
+                                <h5 class="h6">First-Year Follow-Up</h5>
+
+                                <p class="text-muted">
+                                    Four quarterly SEO performance reviews,
+                                    including search visibility, website
+                                    traffic, indexing status and recommendations
+                                    for further improvements.
+                                </p>
+
+                                <p class="small text-muted">
+                                    New pages, extensive copywriting, website
+                                    redesigns, advanced technical repairs and
+                                    backlink acquisition are quoted separately.
+                                    Quarterly reviews include analysis and
+                                    recommendations, not additional
+                                    implementation. Search rankings, indexing,
+                                    traffic and AI search visibility are not
+                                    guaranteed.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request Advanced SEO
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Ongoing SEO Monitoring -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-bar-chart fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h4>Ongoing SEO Monitoring</h4>
+
+                                <p class="service-price">$75/quarter</p>
+                                <p class="text-muted">
+                                    Understand how your online visibility
+                                    changes over time. Quarterly performance
+                                    reviews highlight trends, potential issues
+                                    and opportunities for continued improvement.
+                                </p>
+
+                                <h5 class="h6">What's Included</h5>
+
+                                <ul class="text-muted mb-4">
+                                    <li>Quarterly review of one website</li>
+                                    <li>
+                                        Google Search Console performance
+                                        analysis
+                                    </li>
+                                    <li>
+                                        Google Analytics 4 traffic and
+                                        engagement review
+                                    </li>
+                                    <li>
+                                        Search impressions, clicks and keyword
+                                        performance
+                                    </li>
+                                    <li>Search engine indexing review</li>
+                                    <li>
+                                        Identification of performance trends and
+                                        potential SEO issues
+                                    </li>
+                                    <li>
+                                        Summary of findings and recommended next
+                                        steps
+                                    </li>
+                                </ul>
+
+                                <p class="small text-muted">
+                                    SEO implementation, website updates,
+                                    technical repairs and continuous monitoring
+                                    are not included. Customers who purchase
+                                    Advanced SEO receive four quarterly reviews
+                                    during their first year at no additional
+                                    cost.
+                                </p>
+
+                                <p class="small text-muted">
+                                    Google Search Console and Google Analytics
+                                    must be configured and accessible for their
+                                    respective reports.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request SEO Monitoring
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Basic SEO Notice -->
+                    <div class="approach-card mt-4">
+                        <h3>Building a New Website With Me?</h3>
+                        <p class="text-muted">
+                            Basic on-page SEO is already included in every
+                            website creation package. Additional SEO services
+                            are available for those looking for more in-depth
+                            optimization, research and ongoing performance
+                            monitoring.
+                        </p>
+                    </div>
+
+                    <!-- Free Initial Consultation -->
+                    <div class="text-center mt-5">
+                        <a class="btn btn-primary" href="contact.html">
+                            Let's Improve Your Online Visibility
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- AI & DIY Website Support -->
+            <section
+                class="page-section bg-light"
+                id="ai-diy-support"
+                aria-labelledby="ai-diy-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                <!-- Section Introduction -->
+                <div class="text-center mb-5">
+                    <p class="section-label text-primary mb-2">
+                        AI &amp; DIY Website Support
+                    </p>
+
+                    <h2 class="intro-heading mb-3" id="ai-diy-heading">
+                        You Started It. Let's Make It Work.
+                    </h2>
+
+                    <hr class="divider" />
+
+                    <p class="intro-copy text-muted mb-3">
+                        Tools like Wix, Squarespace, WordPress and AI website
+                        builders make it easier to get online, but getting
+                        everything to work the way you imagined can be a
+                        different story.
+                    </p>
+
+                    <p class="intro-copy text-muted mb-0">
+                        Whether you've hit a technical roadblock, need help
+                        finishing your design or want professional guidance, my
+                        website support services can help you take the next
+                        step.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Website Repair -->
+                    <div class="col-md-6">
+                        <article class="approach-card d-flex flex-column h-100">
+                            <i
+                                class="bi bi-tools fs-1 text-primary mb-3"
+                                aria-hidden="true"
+                            ></i>
+
+                            <h3 class="h4">
+                                My Website Isn't Working Properly
+                            </h3>
+
+                            <p class="text-muted">
+                                Broken buttons, unreliable forms or unexpected
+                                errors? Get help identifying and resolving
+                                technical problems.
+                            </p>
+
+                            <a
+                                class="btn btn-primary mt-auto"
+                                href="#repair-maintenance"
+                            >
+                                Explore Website Repair
+                            </a>
+                        </article>
+                    </div>
+
+                    <!-- Website Redesign -->
+                    <div class="col-md-6">
+                        <article class="approach-card d-flex flex-column h-100">
+                            <i
+                                class="bi bi-phone fs-1 text-primary mb-3"
+                                aria-hidden="true"
+                            ></i>
+
+                            <h3 class="h4">My Website Doesn't Look Right</h3>
+
+                            <p class="text-muted">
+                                Bring more personality, consistency and professionalism
+                                to a design that doesn't quite reflect your vision.
+                            </p>
+
+                            <a
+                                class="btn btn-primary mt-auto"
+                                href="#repair-maintenance"
+                            >
+                                Explore Website Redesign
+                            </a>
+                        </article>
+                    </div>
+
+                    <!-- Website Creation -->
+                    <div class="col-md-6">
+                        <article class="approach-card d-flex flex-column h-100">
+                            <i
+                                class="bi bi-display fs-1 text-primary mb-3"
+                                aria-hidden="true"
+                            ></i>
+
+                            <h3 class="h4">
+                                I Need Someone to Finish My Website
+                            </h3>
+
+                            <p class="text-muted">
+                                You've laid the groundwork. Get professional help
+                                bringing the remaining pieces together.
+                            </p>
+                            <a class="btn btn-primary mt-auto" href="#services">
+                                Explore Website Creation
+                            </a>
+                        </article>
+                    </div>
+
+                    <!-- Free Initial Consultation -->
+                    <div class="col-md-6">
+                        <article class="approach-card d-flex flex-column h-100">
+                            <i
+                                class="bi bi-chat-dots fs-1 text-primary mb-3"
+                                aria-hidden="true"
+                            ></i>
+
+                            <h3 class="h4">I'm Not Sure What to Do Next</h3>
+
+                            <p class="text-muted">
+                                Get a fresh perspective, discuss your concerns and
+                                explore your options during a free initial consultation.
+                            </p>
+
+                            <a
+                                class="btn btn-primary mt-auto"
+                                href="contact.html"
+                            >
+                                Schedule a Free Consultation
+                            </a>
+                        </article>
+                    </div>
+                </div>
+
+                </div>
+            </section>
+            <!-- Additional Services -->
+            <section
+                class="page-section"
+                id="additional-services"
+                aria-labelledby="additional-services-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <!-- Section Introduction -->
+                    <div class="text-center mb-5">
+                        <p class="section-label text-primary mb-2">
+                            Additional Services
+                        </p>
+
+                        <h2
+                            class="intro-heading mb-3"
+                            id="additional-services-heading"
+                        >
+                            The Little Details Make a Big Difference.
+                        </h2>
+
+                        <hr class="divider" />
+
+                        <p class="intro-copy text-muted mb-0">
+                            Complete your online presence with the finishing
+                            touches that bring your brand and digital essentials
+                            together.
+                        </p>
+                    </div>
+                    <div class="row g-4">
+                        <!-- Logo Design -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-palette fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4">Logo Design &amp; Assistance</h3>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $125
+                                </p>
+
+                                <p class="text-muted">
+                                    Establish a recognizable visual identity
+                                    with a custom logo that reflects your
+                                    brand's personality.
+                                </p>
+
+                                <ul class="text-muted mb-4">
+                                    <li>One logo concept</li>
+                                    <li>Two minor revision rounds</li>
+                                    <li>PNG, transparent PNG and JPG files</li>
+                                    <li>Website favicon</li>
+                                </ul>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request Logo Design
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Domain Registration and Renewal -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-globe2 fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4">
+                                    Domain Registration &amp; Renewal
+                                </h3>
+
+                                <p class="text-muted">
+                                    Secure your own online address with
+                                    assistance registering or renewing your
+                                    domain name.
+                                </p>
+
+                                <h4 class="h6">Domain Registration</h4>
+                                <p class="service-price">$30</p>
+
+                                <hr />
+
+                                <h4 class="h6">Domain Renewal</h4>
+                                <p class="service-price">$15</p>
+
+                                <p class="small text-muted mb-4">
+                                    Registrar fees are separate. You retain
+                                    ownership of your domain.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request Domain Services
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Domain and SSL Configuration -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-shield-lock fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4">
+                                    Domain &amp; SSL Configuration
+                                </h3>
+
+                                <p class="text-muted">
+                                    Connect your domain to your hosting provider
+                                    and configure HTTPS for a secure connection.
+                                </p>
+
+                                <h4 class="h6">Domain Configuration</h4>
+                                <p class="service-price">$20</p>
+
+                                <hr />
+
+                                <h4 class="h6">SSL Configuration</h4>
+                                <p class="service-price">$20</p>
+
+                                <hr />
+
+                                <h4 class="h6">Domain and SSL Configuration</h4>
+                                <p class="service-price">$35</p>
+
+                                <p class="small text-muted mb-4">
+                                    Complex configurations and troubleshooting
+                                    require a custom quote.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request Domain &amp; SSL Configuration
+                                </a>
+                            </article>
+                        </div>
+
+                        <!-- Business Email Setup -->
+                        <div class="col-md-6">
+                            <article
+                                class="service-price-card d-flex flex-column h-100"
+                            >
+                                <i
+                                    class="bi bi-envelope fs-1 text-primary mb-3"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <h3 class="h4">Business Email Setup</h3>
+
+                                <p class="service-price">
+                                    <span
+                                        class="small text-muted fw-normal d-block"
+                                    >
+                                        Starting at
+                                    </span>
+                                    $65
+                                </p>
+
+                                <p class="text-muted">
+                                    Make your communications more professional
+                                    with an email address connected to your own
+                                    domain.
+                                </p>
+
+                                <ul class="text-muted mb-4">
+                                    <li>One business email mailbox</li>
+                                    <li>Email DNS configuration</li>
+                                    <li>
+                                        Setup on one device or email application
+                                    </li>
+                                    <li>Incoming and outgoing email testing</li>
+                                </ul>
+
+                                <p class="small text-muted mb-4">
+                                    Additional mailboxes or devices are $25
+                                    each. Email provider subscription fees are
+                                    separate.
+                                </p>
+
+                                <a
+                                    class="btn btn-primary mt-auto"
+                                    href="contact.html"
+                                >
+                                    Request Business Email Setup
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Additional Service Notice -->
+                    <div class="text-center mt-5">
+                        <h3>Need Something Extra?</h3>
+
+                        <p class="text-muted">
+                            Additional pages, features, integrations and custom
+                            functionality can be quoted based on your project
+                            requirements. Third-party subscriptions and provider
+                            fees are separate.
+                        </p>
+
+                        <a class="btn btn-primary" href="contact.html">
+                            Let's Talk About Your Website
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- Frequently Asked Questions -->
+            <section
+                class="page-section bg-light"
+                id="faq"
+                aria-labelledby="faq-heading"
+            >
+                <div class="container px-4 px-lg-5">
+                    <div class="text-center mb-5">
+                        <p class="section-label text-primary">
+                            Frequently Asked Questions
+                        </p>
+
+                        <h2 class="intro-heading mb-4" id="faq-heading">
+                            Good Questions. Straightforward Answers.
+                        </h2>
+                    </div>
+
+                    <div class="mx-auto" style="max-width: 900px">
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Can I speak with a website consultant before
+                                starting a project?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Yes! My website consulting services begin with a
+                                free initial consultation of up to 30 minutes to
+                                discuss your goals, concerns and available
+                                options. Technical investigations and hands-on
+                                work are separate services.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Can I hire someone to build a website for me
+                                instead of using an AI website builder?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Absolutely! I offer custom website design for
+                                individuals and businesses that prefer
+                                professional assistance rather than building
+                                everything themselves. I'll work with you to
+                                create an online presence that reflects your
+                                goals and brand.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Can you fix my website if I built it myself?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Yes. I provide website troubleshooting and
+                                repair services for custom-coded websites and
+                                supported platforms, including Wix, Squarespace
+                                and WordPress. A technical assessment may be
+                                required to determine the cause of the problem.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Do I need a website redesign or just a few
+                                website updates?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                It depends on the condition of your existing
+                                site. Minor content changes may only require
+                                maintenance, while outdated layouts, navigation
+                                problems or larger design changes may benefit
+                                from my website redesign services.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Can you add booking systems, payment options or
+                                other integrations?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Yes. Depending on your platform and
+                                requirements, I can integrate booking systems,
+                                payment solutions, registration tools and other
+                                supported features. Additional development and
+                                third-party fees may apply.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Can I use my own hosting provider or purchase a
+                                website hosting and maintenance package?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Absolutely. You are welcome to use your own
+                                hosting provider, provided it supports your
+                                website's technical requirements. I also offer
+                                website hosting and maintenance packages if you
+                                prefer assistance.
+                            </p>
+                        </details>
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Can I purchase website migration services
+                                without changing my design?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Yes. A migration focuses on transferring your
+                                existing site while preserving its content,
+                                design and supported functionality. Redesigns
+                                and additional features are separate services.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Do you offer small business website support
+                                without a monthly commitment?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Yes. You can request individual repairs,
+                                technical assessments or project-based
+                                improvements without purchasing a monthly
+                                maintenance plan.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                What is the difference between website
+                                maintenance and website management services?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Website maintenance focuses on routine content
+                                updates and health checks. Website management
+                                can involve a broader combination of services,
+                                such as hosting, maintenance and technical
+                                support, depending on your needs.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Can you help with mobile website optimization?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Yes. My mobile website optimization services can
+                                address layouts, navigation, loading performance
+                                and usability. Recommendations and
+                                implementation depend on your selected service
+                                and project scope.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                Do you offer technical SEO services for existing
+                                websites?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Yes. My SEO packages can address issues
+                                involving indexing, broken links, page
+                                performance, mobile usability and other
+                                technical factors, depending on the selected
+                                package.
+                            </p>
+                        </details>
+
+                        <details class="approach-card p-4 mb-3">
+                            <summary class="fw-bold">
+                                What if I need something that isn't listed in
+                                your packages?
+                            </summary>
+
+                            <p class="text-muted mt-3 mb-0">
+                                Not every project fits neatly into a package.
+                                Tell me what you have in mind, and I'll help
+                                determine the scope, available solutions and
+                                custom pricing.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Invitation -->
+            <section
+                class="page-section"
+                id="contact-invitation"
+                aria-labelledby="contact-heading"
+            >
+                <div class="container px-4 px-lg-5 text-center">
+                    <h2 class="intro-heading mb-4" id="contact-heading">
+                        Every Great Project Starts With a Conversation.
+                    </h2>
+
+                    <p class="intro-copy text-muted mb-3">
+                        You don't need to have everything figured out before
+                        reaching out. Tell me what you're working on, what's
+                        frustrating you or where you'd like to go next.
+                    </p>
+
+                    <p class="intro-copy text-muted mb-3">
+                        Together, we'll explore the possibilities and find a
+                        solution that fits your goals and budget.
+                    </p>
+
+                    <p class="fw-bold mb-4">
+                        Your initial consultation is free!
+                    </p>
+
+                    <a class="btn btn-primary btn-xl" href="contact.html">
+                        Let's Get to Know Your Project
+                    </a>
+                </div>
+            </section>
+        </main>
+
+      <!-- Footer -->
+        <footer class="py-5 bg-light border-top" id="site-footer">
+            <div class="container px-4 px-lg-5">
+                <div class="row g-4">
+                    <div class="col-md-6 text-center text-md-start">
+                        <h2 class="h4">PinkkardDesign</h2>
+
+                        <p class="fw-bold mb-2">
+                            Website Design, Consulting &amp; SEO
+                        </p>
+
+                        <p class="text-muted">
+                            Black-owned and woman-owned web design company.
+                        </p>
+
+                        <p class="text-muted mb-2">
+                            <i
+                                class="bi bi-geo-alt me-2"
+                                aria-hidden="true"
+                            ></i>
+                            Based in Charlotte, NC
+                        </p>
+
+                        <p class="text-muted">Serving clients nationwide</p>
+
+                        <p class="mb-2">
+                            <i
+                                class="bi bi-envelope me-2"
+                                aria-hidden="true"
+                            ></i>
+                            <a href="mailto:info@pinkkarddesign.com">
+                                info@pinkkarddesign.com
+                            </a>
+                        </p>
+
+                        <a
+                            href="https://www.instagram.com/pinkkarddesign/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Follow PinkkardDesign on Instagram
+                            <span class="visually-hidden">
+                                (opens in a new tab)
+                            </span>
+                        </a>
+                    </div>
+
+                    <div class="col-md-6 text-center text-md-start">
+                        <h2 class="h5" id="footer-nav-heading">
+                            Explore PinkkardDesign
+                        </h2>
+
+                        <nav aria-labelledby="footer-nav-heading">
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <a href="index.html">Home</a>
+                                </li>
+
+                                <li class="mb-2">
+                                    <a href="services.html">Services</a>
+                                </li>
+
+                                <li class="mb-2">
+                                    <a href="featuredproject.html">
+                                        Featured Project
+                                    </a>
+                                </li>
+
+                                <li class="mb-2">
+                                    <a href="portfolio.html">Portfolio</a>
+                                </li>
+
+                                <li class="mb-2">
+                                    <a href="contact.html" aria-current="page">
+                                        Contact
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+
+                <hr class="my-4" />
+
+                <nav
+                    class="d-flex flex-wrap justify-content-center gap-3 mb-3"
+                    aria-label="Legal and privacy navigation"
+                >
+                    <a href="terms.html">Terms &amp; Conditions</a>
+
+                    <a href="privacy.html">Privacy Policy</a>
+
+                </nav>
+
+                <div class="small text-muted text-center">
+                    Copyright &copy; 2026 PinkkardDesign LLC
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
 </html>
