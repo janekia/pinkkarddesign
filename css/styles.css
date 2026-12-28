@@ -10889,40 +10889,28 @@ hr.divider-light {
 }
 @media (min-width: 992px) {
   #mainNav {
-    box-shadow: none;
-    background-color: transparent;
-  }
-  #mainNav .navbar-brand {
-    color: rgba(255, 255, 255, 0.7);
-  }
-  #mainNav .navbar-brand:hover {
-    color: #fff;
-  }
-  #mainNav .navbar-nav .nav-item .nav-link {
-    color: rgba(255, 255, 255, 0.7);
-    padding: 0 1rem;
-  }
-  #mainNav .navbar-nav .nav-item .nav-link:hover {
-    color: #fff;
-  }
-  #mainNav .navbar-nav .nav-item:last-child .nav-link {
-    padding-right: 0;
-  }
-  #mainNav.navbar-shrink {
     box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
     background-color: #fff;
   }
-  #mainNav.navbar-shrink .navbar-brand {
+
+  #mainNav .navbar-brand,
+  #mainNav .navbar-nav .nav-item .nav-link {
     color: #212529;
   }
-  #mainNav.navbar-shrink .navbar-brand:hover {
-    color: #f4623a;
+
+  #mainNav .navbar-brand:hover,
+  #mainNav .navbar-brand:focus,
+  #mainNav .navbar-nav .nav-item .nav-link:hover,
+  #mainNav .navbar-nav .nav-item .nav-link:focus {
+    color: var(--bs-primary);
   }
-  #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link {
-    color: #212529;
+
+  #mainNav .navbar-nav .nav-item .nav-link {
+    padding: 0 1rem;
   }
-  #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link:hover {
-    color: #f4623a;
+
+  #mainNav .navbar-nav .nav-item:last-child .nav-link {
+    padding-right: 0;
   }
 }
 
@@ -11012,28 +11000,31 @@ header.masthead.masthead-home {
 header.masthead.masthead-services {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("/src/assets/services-masthead.jpg");
+        url("/src/assets/services-masthead.webp");
 }
 
 /* Portfolio */
 header.masthead.masthead-portfolio {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("/src/assets/portfolio-masthead.jpg");
+        url("/src/assets/portfolio-masthead.webp");
 }
 
 /* Featured Project */
 header.masthead.masthead-featured {
     background-image:
-        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("/src/assets/fiz.png");
+        linear-gradient(
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url("/src/assets/fiz.webp");
 }
 
 /* Contact */
 header.masthead.masthead-contact {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("/src/assets/contact-masthead.jpg");
+        url("/src/assets/contact-masthead.webp");
 }
 
 /* PinkkardDesign brand colors */
@@ -11109,4 +11100,12 @@ hr.divider-light {
 .form-select:focus {
     border-color: #c2185b;
     box-shadow: 0 0 0 0.25rem rgba(194, 24, 91, 0.2);
+}
+#services,
+#repair-maintenance,
+#seo-consulting,
+#ai-diy-support,
+#additional-services,
+#faq {
+    scroll-margin-top: 5rem;
 }
